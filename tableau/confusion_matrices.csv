@@ -1,0 +1,21 @@
+model,actual,predicted,rows
+Majority class,High cost,High cost,0
+Majority class,Rest,High cost,0
+Majority class,High cost,Rest,11475
+Majority class,Rest,Rest,104423
+Rule: n_chronic >= 7,High cost,High cost,5114
+Rule: n_chronic >= 7,Rest,High cost,8554
+Rule: n_chronic >= 7,High cost,Rest,6361
+Rule: n_chronic >= 7,Rest,Rest,95869
+Logistic Regression,High cost,High cost,8938
+Logistic Regression,Rest,High cost,24784
+Logistic Regression,High cost,Rest,2537
+Logistic Regression,Rest,Rest,79639
+Random Forest,High cost,High cost,9066
+Random Forest,Rest,High cost,25873
+Random Forest,High cost,Rest,2409
+Random Forest,Rest,Rest,78550
+Gradient-Boosted Trees,High cost,High cost,9098
+Gradient-Boosted Trees,Rest,High cost,25918
+Gradient-Boosted Trees,High cost,Rest,2377
+Gradient-Boosted Trees,Rest,Rest,78505

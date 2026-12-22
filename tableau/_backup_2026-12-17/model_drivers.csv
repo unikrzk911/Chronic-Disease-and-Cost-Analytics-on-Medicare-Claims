@@ -1,0 +1,229 @@
+model,feature,value
+Logistic Regression,sex_vec_Female,-0.008201538302256875
+Logistic Regression,sex_vec_Male,0.00820153830224493
+Logistic Regression,race_vec_White,-0.011884413576881536
+Logistic Regression,race_vec_Black,0.037339854516225464
+Logistic Regression,race_vec_Other,0.0
+Logistic Regression,race_vec_Hispanic,0.0
+Logistic Regression,state_vec_California,-0.010063614558709215
+Logistic Regression,state_vec_Florida,-0.01828373867051734
+Logistic Regression,state_vec_Texas,0.0
+Logistic Regression,state_vec_New York,0.0
+Logistic Regression,state_vec_Pennsylvania,0.0
+Logistic Regression,state_vec_Illinois,9.737527751615152e-05
+Logistic Regression,state_vec_Ohio,0.03218330429265692
+Logistic Regression,state_vec_Michigan,0.0
+Logistic Regression,state_vec_North Carolina,0.009945859824543683
+Logistic Regression,state_vec_New Jersey,0.0
+Logistic Regression,state_vec_Georgia,0.0
+Logistic Regression,state_vec_Virginia,0.0
+Logistic Regression,state_vec_Tennessee,0.0
+Logistic Regression,state_vec_Indiana,0.0
+Logistic Regression,state_vec_Massachusetts,0.0
+Logistic Regression,state_vec_Missouri,0.0033743626201684592
+Logistic Regression,state_vec_Alabama,0.0
+Logistic Regression,state_vec_Washington,0.0
+Logistic Regression,state_vec_Wisconsin,0.0
+Logistic Regression,state_vec_Maryland,0.029810432095628208
+Logistic Regression,state_vec_South Carolina,0.0
+Logistic Regression,state_vec_Kentucky,0.03543524841989658
+Logistic Regression,state_vec_Arizona,0.0
+Logistic Regression,state_vec_Minnesota,0.0
+Logistic Regression,state_vec_Louisiana,0.0
+Logistic Regression,state_vec_Oklahoma,0.02474468193402044
+Logistic Regression,state_vec_Connecticut,0.0
+Logistic Regression,state_vec_Arkansas,0.0
+Logistic Regression,state_vec_Iowa,0.0
+Logistic Regression,state_vec_Colorado,0.0
+Logistic Regression,state_vec_Mississippi,0.07822410205869859
+Logistic Regression,state_vec_Kansas,0.0
+Logistic Regression,state_vec_Oregon,0.0
+Logistic Regression,state_vec_West Virginia,0.0
+Logistic Regression,state_vec_Other,0.0
+Logistic Regression,state_vec_Nebraska,0.0
+Logistic Regression,state_vec_New Mexico,0.0
+Logistic Regression,state_vec_Nevada,0.0
+Logistic Regression,state_vec_Maine,0.0
+Logistic Regression,state_vec_Utah,-0.01510597384265687
+Logistic Regression,state_vec_New Hampshire,0.0
+Logistic Regression,state_vec_Idaho,0.0
+Logistic Regression,state_vec_Delaware,0.044655205069594625
+Logistic Regression,state_vec_Montana,0.0
+Logistic Regression,state_vec_Hawaii,0.0
+Logistic Regression,state_vec_Rhode Island,0.0
+Logistic Regression,state_vec_South Dakota,0.039722319025472054
+Logistic Regression,state_vec_Vermont,-0.04718657372511546
+Logistic Regression,state_vec_North Dakota,0.0
+Logistic Regression,state_vec_Wyoming,-0.039145319080908625
+Logistic Regression,state_vec_District of Columbia,0.0
+Logistic Regression,state_vec_Alaska,-0.017619175701583435
+Logistic Regression,esrd,0.46999238192275755
+Logistic Regression,alzheimers,0.0
+Logistic Regression,heart_failure,0.2749462707947481
+Logistic Regression,kidney_disease,0.9196672648252184
+Logistic Regression,cancer,0.29754311813806683
+Logistic Regression,copd,0.5104711559787279
+Logistic Regression,depression,-0.05365576543790169
+Logistic Regression,diabetes,0.08090334420795323
+Logistic Regression,ischemic_heart,0.38860479354182037
+Logistic Regression,osteoporosis,-0.20280621096280751
+Logistic Regression,ra_oa,0.0
+Logistic Regression,stroke_tia,0.3513607101404119
+Logistic Regression,age,0.0
+Logistic Regression,n_chronic,0.31364874750623084
+Logistic Regression,part_a_months,0.02090606884058365
+Logistic Regression,part_b_months,0.004933715560711078
+Logistic Regression,hmo_months,0.0
+Logistic Regression,part_d_months,-0.008428381109661426
+Random Forest,sex_vec_Female,0.0005178628307877325
+Random Forest,sex_vec_Male,0.0004679502563190171
+Random Forest,race_vec_White,0.00043493781896095926
+Random Forest,race_vec_Black,0.000422274898997554
+Random Forest,race_vec_Other,0.00028127820536207894
+Random Forest,race_vec_Hispanic,0.0002423879723302489
+Random Forest,state_vec_California,0.0002597681661555703
+Random Forest,state_vec_Florida,0.00023695686883893046
+Random Forest,state_vec_Texas,0.000269182934469578
+Random Forest,state_vec_New York,0.000236568512323415
+Random Forest,state_vec_Pennsylvania,0.00023611808133918499
+Random Forest,state_vec_Illinois,0.00022583233117364182
+Random Forest,state_vec_Ohio,0.0002475811286875114
+Random Forest,state_vec_Michigan,0.0002216769166380017
+Random Forest,state_vec_North Carolina,0.00024043617390819341
+Random Forest,state_vec_New Jersey,0.00023250943808350124
+Random Forest,state_vec_Georgia,0.0002472887608735307
+Random Forest,state_vec_Virginia,0.00017754358205413826
+Random Forest,state_vec_Tennessee,0.00019785370213407924
+Random Forest,state_vec_Indiana,0.00021544079632958348
+Random Forest,state_vec_Massachusetts,0.00021587375466136592
+Random Forest,state_vec_Missouri,0.00019061077130913564
+Random Forest,state_vec_Alabama,0.00015464770346878572
+Random Forest,state_vec_Washington,0.0001673702461654812
+Random Forest,state_vec_Wisconsin,0.0002038795327262086
+Random Forest,state_vec_Maryland,0.00019439688629765088
+Random Forest,state_vec_South Carolina,0.00018589567559738014
+Random Forest,state_vec_Kentucky,0.00022515677097845722
+Random Forest,state_vec_Arizona,0.00020117757362393766
+Random Forest,state_vec_Minnesota,0.0001682358412612572
+Random Forest,state_vec_Louisiana,0.000206294974545377
+Random Forest,state_vec_Oklahoma,0.000149766291877758
+Random Forest,state_vec_Connecticut,0.00015068238313385284
+Random Forest,state_vec_Arkansas,0.00017255591715982632
+Random Forest,state_vec_Iowa,0.00020497462317151653
+Random Forest,state_vec_Colorado,0.0001728112501524101
+Random Forest,state_vec_Mississippi,0.00016787521325810868
+Random Forest,state_vec_Kansas,0.00016456737407991335
+Random Forest,state_vec_Oregon,0.00017473690522980105
+Random Forest,state_vec_West Virginia,0.00015435080333955548
+Random Forest,state_vec_Other,0.00023151173367898882
+Random Forest,state_vec_Nebraska,0.00015924964715562532
+Random Forest,state_vec_New Mexico,0.0001398835406761164
+Random Forest,state_vec_Nevada,0.00015837372558451048
+Random Forest,state_vec_Maine,0.0001176964327204594
+Random Forest,state_vec_Utah,0.0001248717868049845
+Random Forest,state_vec_New Hampshire,0.0001770548587286952
+Random Forest,state_vec_Idaho,9.034085038825072e-05
+Random Forest,state_vec_Delaware,0.00014584808339342518
+Random Forest,state_vec_Montana,7.310789831577327e-05
+Random Forest,state_vec_Hawaii,9.867362853849145e-05
+Random Forest,state_vec_Rhode Island,0.00011219143026910523
+Random Forest,state_vec_South Dakota,0.00014078752952405567
+Random Forest,state_vec_Vermont,6.852795309996793e-05
+Random Forest,state_vec_North Dakota,9.280247887801944e-05
+Random Forest,state_vec_Wyoming,9.033427321629028e-05
+Random Forest,state_vec_District of Columbia,0.00010010353304439518
+Random Forest,state_vec_Alaska,4.015965235991983e-05
+Random Forest,esrd,0.0652966634767837
+Random Forest,alzheimers,0.02806922587557604
+Random Forest,heart_failure,0.0921854117989153
+Random Forest,kidney_disease,0.22237660643550913
+Random Forest,cancer,0.01509245616275594
+Random Forest,copd,0.10577378401889954
+Random Forest,depression,0.023990896680145406
+Random Forest,diabetes,0.06012323496999631
+Random Forest,ischemic_heart,0.061509773700250826
+Random Forest,osteoporosis,0.00468143317704331
+Random Forest,ra_oa,0.010804086883711777
+Random Forest,stroke_tia,0.017642749635085306
+Random Forest,age,0.0034871183432376865
+Random Forest,n_chronic,0.2722630169292037
+Random Forest,part_a_months,0.001238303943521795
+Random Forest,part_b_months,0.001272120807983752
+Random Forest,hmo_months,0.0008824429975885501
+Random Forest,part_d_months,0.001911845259611054
+Gradient-Boosted Trees,sex_vec_Female,0.00227333271789066
+Gradient-Boosted Trees,sex_vec_Male,0.0
+Gradient-Boosted Trees,race_vec_White,0.0009332184456013291
+Gradient-Boosted Trees,race_vec_Black,0.0010784461117169075
+Gradient-Boosted Trees,race_vec_Other,0.0010798566307538065
+Gradient-Boosted Trees,race_vec_Hispanic,6.442296469437644e-05
+Gradient-Boosted Trees,state_vec_California,0.0004388227866587028
+Gradient-Boosted Trees,state_vec_Florida,0.0005716542884833906
+Gradient-Boosted Trees,state_vec_Texas,0.001105146950642742
+Gradient-Boosted Trees,state_vec_New York,0.00018574589107785185
+Gradient-Boosted Trees,state_vec_Pennsylvania,7.275843023468792e-05
+Gradient-Boosted Trees,state_vec_Illinois,0.0007712571992710312
+Gradient-Boosted Trees,state_vec_Ohio,0.00024025203766502885
+Gradient-Boosted Trees,state_vec_Michigan,0.0005053329266239776
+Gradient-Boosted Trees,state_vec_North Carolina,0.0006098638648182184
+Gradient-Boosted Trees,state_vec_New Jersey,0.0004901488958129146
+Gradient-Boosted Trees,state_vec_Georgia,0.00023821273076483026
+Gradient-Boosted Trees,state_vec_Virginia,0.00026512558178713003
+Gradient-Boosted Trees,state_vec_Tennessee,3.707953305137571e-05
+Gradient-Boosted Trees,state_vec_Indiana,4.007415480824014e-05
+Gradient-Boosted Trees,state_vec_Massachusetts,0.0005971012755675147
+Gradient-Boosted Trees,state_vec_Missouri,0.0006788281029431748
+Gradient-Boosted Trees,state_vec_Alabama,0.0
+Gradient-Boosted Trees,state_vec_Washington,0.0011394776439371346
+Gradient-Boosted Trees,state_vec_Wisconsin,0.00045482193766993134
+Gradient-Boosted Trees,state_vec_Maryland,0.0010298709699814036
+Gradient-Boosted Trees,state_vec_South Carolina,0.0006015467944350886
+Gradient-Boosted Trees,state_vec_Kentucky,0.0014437047791583328
+Gradient-Boosted Trees,state_vec_Arizona,0.00019669923703968377
+Gradient-Boosted Trees,state_vec_Minnesota,0.00036973997882455245
+Gradient-Boosted Trees,state_vec_Louisiana,0.0006408295106942491
+Gradient-Boosted Trees,state_vec_Oklahoma,0.0014212562385452726
+Gradient-Boosted Trees,state_vec_Connecticut,0.00046118964904597883
+Gradient-Boosted Trees,state_vec_Arkansas,0.0
+Gradient-Boosted Trees,state_vec_Iowa,0.001417673174905364
+Gradient-Boosted Trees,state_vec_Colorado,0.00037625321821225697
+Gradient-Boosted Trees,state_vec_Mississippi,0.0009717076994220811
+Gradient-Boosted Trees,state_vec_Kansas,0.0003271989526705658
+Gradient-Boosted Trees,state_vec_Oregon,0.00030882176006512865
+Gradient-Boosted Trees,state_vec_West Virginia,0.000513274158992241
+Gradient-Boosted Trees,state_vec_Other,0.0005328241852481665
+Gradient-Boosted Trees,state_vec_Nebraska,0.0004977998535017628
+Gradient-Boosted Trees,state_vec_New Mexico,0.0007706053812580514
+Gradient-Boosted Trees,state_vec_Nevada,0.0
+Gradient-Boosted Trees,state_vec_Maine,1.110481519672145e-05
+Gradient-Boosted Trees,state_vec_Utah,0.00041273552346855324
+Gradient-Boosted Trees,state_vec_New Hampshire,0.000739395366310757
+Gradient-Boosted Trees,state_vec_Idaho,6.86585094428538e-05
+Gradient-Boosted Trees,state_vec_Delaware,0.0011267311918692986
+Gradient-Boosted Trees,state_vec_Montana,0.00024064751670237514
+Gradient-Boosted Trees,state_vec_Hawaii,0.0003315221960426287
+Gradient-Boosted Trees,state_vec_Rhode Island,0.0007087220062778303
+Gradient-Boosted Trees,state_vec_South Dakota,0.0006653788625046625
+Gradient-Boosted Trees,state_vec_Vermont,0.0003659687537588881
+Gradient-Boosted Trees,state_vec_North Dakota,0.00021589092912365713
+Gradient-Boosted Trees,state_vec_Wyoming,0.0
+Gradient-Boosted Trees,state_vec_District of Columbia,7.990750027490546e-05
+Gradient-Boosted Trees,state_vec_Alaska,0.0003717126666409704
+Gradient-Boosted Trees,esrd,0.023943002783238878
+Gradient-Boosted Trees,alzheimers,0.007875596276808828
+Gradient-Boosted Trees,heart_failure,0.023063492897835762
+Gradient-Boosted Trees,kidney_disease,0.09368541636775253
+Gradient-Boosted Trees,cancer,0.028957752193714898
+Gradient-Boosted Trees,copd,0.03015393860562133
+Gradient-Boosted Trees,depression,0.007702207445360842
+Gradient-Boosted Trees,diabetes,0.0055659527416295285
+Gradient-Boosted Trees,ischemic_heart,0.06892265595571861
+Gradient-Boosted Trees,osteoporosis,0.030462357424716348
+Gradient-Boosted Trees,ra_oa,0.013246702638165542
+Gradient-Boosted Trees,stroke_tia,0.029958328259679538
+Gradient-Boosted Trees,age,0.013999944597254654
+Gradient-Boosted Trees,n_chronic,0.560617384115697
+Gradient-Boosted Trees,part_a_months,0.0035631302046836353
+Gradient-Boosted Trees,part_b_months,0.0026137696836586607
+Gradient-Boosted Trees,hmo_months,0.0011867493804296175
+Gradient-Boosted Trees,part_d_months,0.023391265945944408

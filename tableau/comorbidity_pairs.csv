@@ -1,0 +1,243 @@
+cost_group,condition_a,condition_b,both_present,summaries,pct_of_group
+Rest,ischemic_heart,kidney_disease,99068,520959,19.02
+High cost,heart_failure,heart_failure,46036,57904,79.5
+High cost,kidney_disease,copd,24175,57904,41.75
+Rest,cancer,copd,14065,520959,2.7
+High cost,heart_failure,depression,25230,57904,43.57
+Rest,stroke_tia,diabetes,21551,520959,4.14
+High cost,ra_oa,stroke_tia,4824,57904,8.33
+Rest,stroke_tia,ra_oa,8847,520959,1.7
+Rest,alzheimers,osteoporosis,44518,520959,8.55
+High cost,diabetes,depression,27031,57904,46.68
+High cost,depression,stroke_tia,6926,57904,11.96
+Rest,heart_failure,ischemic_heart,171291,520959,32.88
+Rest,heart_failure,ra_oa,64179,520959,12.32
+Rest,diabetes,cancer,33502,520959,6.43
+High cost,heart_failure,diabetes,40749,57904,70.37
+High cost,copd,diabetes,27890,57904,48.17
+High cost,osteoporosis,copd,12271,57904,21.19
+High cost,depression,depression,30192,57904,52.14
+High cost,stroke_tia,ra_oa,4824,57904,8.33
+Rest,diabetes,heart_failure,154339,520959,29.63
+Rest,heart_failure,kidney_disease,81135,520959,15.57
+Rest,osteoporosis,alzheimers,44518,520959,8.55
+High cost,ra_oa,copd,13309,57904,22.98
+Rest,osteoporosis,stroke_tia,9040,520959,1.74
+High cost,osteoporosis,kidney_disease,15530,57904,26.82
+High cost,osteoporosis,diabetes,18628,57904,32.17
+High cost,depression,diabetes,27031,57904,46.68
+High cost,depression,ischemic_heart,28020,57904,48.39
+High cost,depression,ra_oa,13349,57904,23.05
+Rest,diabetes,ischemic_heart,212532,520959,40.8
+Rest,osteoporosis,osteoporosis,128550,520959,24.68
+Rest,ra_oa,copd,30601,520959,5.87
+High cost,ischemic_heart,alzheimers,28702,57904,49.57
+Rest,copd,alzheimers,39431,520959,7.57
+High cost,depression,heart_failure,25230,57904,43.57
+Rest,cancer,kidney_disease,17676,520959,3.39
+Rest,depression,diabetes,110741,520959,21.26
+Rest,diabetes,stroke_tia,21551,520959,4.14
+Rest,ischemic_heart,osteoporosis,91607,520959,17.58
+Rest,osteoporosis,ra_oa,42505,520959,8.16
+High cost,heart_failure,ischemic_heart,42897,57904,74.08
+High cost,kidney_disease,ischemic_heart,38622,57904,66.7
+High cost,kidney_disease,depression,22741,57904,39.27
+Rest,diabetes,ra_oa,84721,520959,16.26
+Rest,ra_oa,diabetes,84721,520959,16.26
+Rest,ischemic_heart,copd,75399,520959,14.47
+Rest,alzheimers,depression,63261,520959,12.14
+Rest,alzheimers,kidney_disease,50459,520959,9.69
+Rest,heart_failure,alzheimers,82729,520959,15.88
+High cost,cancer,heart_failure,11027,57904,19.04
+High cost,ischemic_heart,cancer,12402,57904,21.42
+High cost,ischemic_heart,diabetes,45544,57904,78.65
+High cost,ischemic_heart,depression,28020,57904,48.39
+High cost,ischemic_heart,ra_oa,21513,57904,37.15
+High cost,ra_oa,depression,13349,57904,23.05
+High cost,cancer,ra_oa,5716,57904,9.87
+Rest,ra_oa,ischemic_heart,89751,520959,17.23
+Rest,depression,copd,41900,520959,8.04
+Rest,ischemic_heart,depression,116803,520959,22.42
+High cost,osteoporosis,cancer,5262,57904,9.09
+High cost,kidney_disease,stroke_tia,9348,57904,16.14
+High cost,stroke_tia,diabetes,10588,57904,18.29
+High cost,osteoporosis,ra_oa,9900,57904,17.1
+Rest,kidney_disease,ra_oa,40444,520959,7.76
+Rest,ischemic_heart,ra_oa,89751,520959,17.23
+Rest,osteoporosis,ischemic_heart,91607,520959,17.58
+High cost,alzheimers,kidney_disease,23845,57904,41.18
+High cost,heart_failure,ra_oa,18823,57904,32.51
+High cost,kidney_disease,diabetes,37191,57904,64.23
+High cost,diabetes,kidney_disease,37191,57904,64.23
+Rest,ischemic_heart,cancer,37391,520959,7.18
+High cost,depression,osteoporosis,12055,57904,20.82
+Rest,heart_failure,heart_failure,221052,520959,42.43
+Rest,heart_failure,depression,86626,520959,16.63
+Rest,depression,ischemic_heart,116803,520959,22.42
+Rest,osteoporosis,depression,48919,520959,9.39
+High cost,osteoporosis,ischemic_heart,19518,57904,33.71
+Rest,alzheimers,copd,39431,520959,7.57
+High cost,stroke_tia,ischemic_heart,10998,57904,18.99
+High cost,cancer,stroke_tia,2871,57904,4.96
+Rest,kidney_disease,kidney_disease,122622,520959,23.54
+Rest,ischemic_heart,stroke_tia,23042,520959,4.42
+Rest,ra_oa,stroke_tia,8847,520959,1.7
+Rest,copd,copd,92432,520959,17.74
+Rest,kidney_disease,copd,39025,520959,7.49
+Rest,copd,ra_oa,30601,520959,5.87
+Rest,cancer,heart_failure,27018,520959,5.19
+Rest,depression,cancer,18137,520959,3.48
+Rest,kidney_disease,depression,53541,520959,10.28
+Rest,depression,kidney_disease,53541,520959,10.28
+Rest,alzheimers,diabetes,100598,520959,19.31
+High cost,heart_failure,alzheimers,26345,57904,45.5
+High cost,kidney_disease,alzheimers,23845,57904,41.18
+High cost,kidney_disease,heart_failure,35589,57904,61.46
+High cost,diabetes,ra_oa,20571,57904,35.53
+High cost,depression,kidney_disease,22741,57904,39.27
+High cost,stroke_tia,osteoporosis,4605,57904,7.95
+Rest,diabetes,kidney_disease,97588,520959,18.73
+Rest,ra_oa,kidney_disease,40444,520959,7.76
+Rest,ra_oa,osteoporosis,42505,520959,8.16
+Rest,depression,alzheimers,63261,520959,12.14
+Rest,kidney_disease,alzheimers,50459,520959,9.69
+High cost,kidney_disease,kidney_disease,41685,57904,71.99
+High cost,copd,ra_oa,13309,57904,22.98
+High cost,ra_oa,ra_oa,23022,57904,39.76
+High cost,stroke_tia,kidney_disease,9348,57904,16.14
+High cost,osteoporosis,stroke_tia,4605,57904,7.95
+Rest,heart_failure,osteoporosis,64977,520959,12.47
+Rest,cancer,diabetes,33502,520959,6.43
+Rest,copd,kidney_disease,39025,520959,7.49
+High cost,alzheimers,ra_oa,13154,57904,22.72
+High cost,alzheimers,ischemic_heart,28702,57904,49.57
+High cost,heart_failure,osteoporosis,17354,57904,29.97
+High cost,cancer,osteoporosis,5262,57904,9.09
+High cost,ischemic_heart,kidney_disease,38622,57904,66.7
+High cost,stroke_tia,alzheimers,7805,57904,13.48
+Rest,stroke_tia,cancer,4006,520959,0.77
+Rest,depression,depression,160962,520959,30.9
+Rest,diabetes,osteoporosis,85484,520959,16.41
+High cost,cancer,copd,8196,57904,14.15
+High cost,diabetes,ischemic_heart,45544,57904,78.65
+High cost,stroke_tia,cancer,2871,57904,4.96
+Rest,ra_oa,depression,48848,520959,9.38
+High cost,alzheimers,heart_failure,26345,57904,45.5
+High cost,copd,kidney_disease,24175,57904,41.75
+Rest,ra_oa,cancer,14597,520959,2.8
+Rest,copd,stroke_tia,9448,520959,1.81
+High cost,ischemic_heart,stroke_tia,10998,57904,18.99
+Rest,depression,ra_oa,48848,520959,9.38
+Rest,stroke_tia,ischemic_heart,23042,520959,4.42
+Rest,copd,ischemic_heart,75399,520959,14.47
+Rest,depression,heart_failure,86626,520959,16.63
+Rest,diabetes,copd,70144,520959,13.46
+Rest,alzheimers,stroke_tia,14334,520959,2.75
+High cost,diabetes,heart_failure,40749,57904,70.37
+High cost,kidney_disease,osteoporosis,15530,57904,26.82
+High cost,ischemic_heart,copd,29127,57904,50.3
+High cost,osteoporosis,osteoporosis,21026,57904,36.31
+Rest,osteoporosis,cancer,15676,520959,3.01
+Rest,ischemic_heart,ischemic_heart,321872,520959,61.78
+Rest,alzheimers,ischemic_heart,107816,520959,20.7
+Rest,kidney_disease,stroke_tia,12317,520959,2.36
+High cost,diabetes,alzheimers,27663,57904,47.77
+High cost,alzheimers,cancer,7458,57904,12.88
+High cost,copd,ischemic_heart,29127,57904,50.3
+High cost,ischemic_heart,osteoporosis,19518,57904,33.71
+High cost,alzheimers,stroke_tia,7805,57904,13.48
+High cost,ra_oa,ischemic_heart,21513,57904,37.15
+Rest,ra_oa,ra_oa,117568,520959,22.57
+Rest,ischemic_heart,heart_failure,171291,520959,32.88
+Rest,stroke_tia,heart_failure,18763,520959,3.6
+Rest,stroke_tia,osteoporosis,9040,520959,1.74
+High cost,heart_failure,cancer,11027,57904,19.04
+High cost,cancer,cancer,13411,57904,23.16
+High cost,depression,copd,18149,57904,31.34
+High cost,osteoporosis,depression,12055,57904,20.82
+High cost,stroke_tia,stroke_tia,11574,57904,19.99
+High cost,ra_oa,osteoporosis,9900,57904,17.1
+High cost,stroke_tia,depression,6926,57904,11.96
+Rest,stroke_tia,alzheimers,14334,520959,2.75
+Rest,cancer,ischemic_heart,37391,520959,7.18
+High cost,ischemic_heart,ischemic_heart,52319,57904,90.35
+Rest,kidney_disease,diabetes,97588,520959,18.73
+Rest,cancer,cancer,50384,520959,9.67
+Rest,heart_failure,copd,62050,520959,11.91
+Rest,ischemic_heart,alzheimers,107816,520959,20.7
+Rest,diabetes,depression,110741,520959,21.26
+Rest,cancer,alzheimers,17445,520959,3.35
+Rest,heart_failure,stroke_tia,18763,520959,3.6
+Rest,copd,diabetes,70144,520959,13.46
+Rest,kidney_disease,osteoporosis,39275,520959,7.54
+High cost,alzheimers,copd,18752,57904,32.38
+High cost,alzheimers,diabetes,27663,57904,47.77
+High cost,ra_oa,kidney_disease,16652,57904,28.76
+High cost,cancer,alzheimers,7458,57904,12.88
+High cost,cancer,diabetes,11664,57904,20.14
+High cost,cancer,ischemic_heart,12402,57904,21.42
+High cost,depression,cancer,7256,57904,12.53
+Rest,kidney_disease,cancer,17676,520959,3.39
+Rest,ra_oa,heart_failure,64179,520959,12.32
+Rest,depression,osteoporosis,48919,520959,9.39
+Rest,osteoporosis,diabetes,85484,520959,16.41
+Rest,alzheimers,heart_failure,82729,520959,15.88
+High cost,alzheimers,alzheimers,30855,57904,53.29
+High cost,kidney_disease,ra_oa,16652,57904,28.76
+High cost,ra_oa,heart_failure,18823,57904,32.51
+High cost,diabetes,cancer,11664,57904,20.14
+High cost,osteoporosis,alzheimers,12151,57904,20.98
+Rest,stroke_tia,copd,9448,520959,1.81
+High cost,alzheimers,depression,18207,57904,31.44
+High cost,copd,stroke_tia,7345,57904,12.68
+High cost,ra_oa,cancer,5716,57904,9.87
+Rest,heart_failure,diabetes,154339,520959,29.63
+Rest,stroke_tia,kidney_disease,12317,520959,2.36
+High cost,copd,depression,18149,57904,31.34
+High cost,heart_failure,stroke_tia,10279,57904,17.75
+Rest,alzheimers,alzheimers,145550,520959,27.94
+Rest,alzheimers,cancer,17445,520959,3.35
+Rest,stroke_tia,stroke_tia,28032,520959,5.38
+Rest,copd,osteoporosis,30619,520959,5.88
+Rest,kidney_disease,heart_failure,81135,520959,15.57
+Rest,cancer,ra_oa,14597,520959,2.8
+High cost,alzheimers,osteoporosis,12151,57904,20.98
+Rest,ischemic_heart,diabetes,212532,520959,40.8
+Rest,osteoporosis,heart_failure,64977,520959,12.47
+Rest,osteoporosis,copd,30619,520959,5.88
+High cost,heart_failure,copd,27008,57904,46.64
+High cost,ra_oa,alzheimers,13154,57904,22.72
+Rest,stroke_tia,depression,12893,520959,2.47
+High cost,copd,osteoporosis,12271,57904,21.19
+High cost,ischemic_heart,heart_failure,42897,57904,74.08
+High cost,osteoporosis,heart_failure,17354,57904,29.97
+Rest,cancer,depression,18137,520959,3.48
+High cost,diabetes,stroke_tia,10588,57904,18.29
+High cost,stroke_tia,copd,7345,57904,12.68
+Rest,kidney_disease,ischemic_heart,99068,520959,19.02
+High cost,copd,alzheimers,18752,57904,32.38
+High cost,copd,copd,30965,57904,53.48
+Rest,heart_failure,cancer,27018,520959,5.19
+Rest,cancer,osteoporosis,15676,520959,3.01
+Rest,diabetes,alzheimers,100598,520959,19.31
+Rest,alzheimers,ra_oa,42451,520959,8.15
+High cost,ra_oa,diabetes,20571,57904,35.53
+High cost,cancer,kidney_disease,9943,57904,17.17
+High cost,diabetes,osteoporosis,18628,57904,32.17
+High cost,stroke_tia,heart_failure,10279,57904,17.75
+Rest,cancer,stroke_tia,4006,520959,0.77
+Rest,diabetes,diabetes,284240,520959,54.56
+Rest,copd,heart_failure,62050,520959,11.91
+Rest,copd,depression,41900,520959,8.04
+Rest,osteoporosis,kidney_disease,39275,520959,7.54
+High cost,heart_failure,kidney_disease,35589,57904,61.46
+High cost,copd,heart_failure,27008,57904,46.64
+High cost,diabetes,copd,27890,57904,48.17
+High cost,diabetes,diabetes,49252,57904,85.06
+Rest,depression,stroke_tia,12893,520959,2.47
+Rest,copd,cancer,14065,520959,2.7
+High cost,cancer,depression,7256,57904,12.53
+Rest,ra_oa,alzheimers,42451,520959,8.15
+High cost,kidney_disease,cancer,9943,57904,17.17
+High cost,copd,cancer,8196,57904,14.15
+High cost,depression,alzheimers,18207,57904,31.44

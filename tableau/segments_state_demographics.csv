@@ -1,0 +1,1315 @@
+state,age_band,sex,race,summaries,high_cost_summaries,total_reimb
+California,85+,Female,Hispanic,264,17,1288300.0
+Texas,75-84,Female,White,5541,585,33906510.0
+North Carolina,75-84,Female,White,2996,287,17329290.0
+North Carolina,85+,Female,Black,305,33,1803470.0
+Arizona,<65,Male,Black,35,5,201990.0
+New York,85+,Female,Other,121,20,1105540.0
+New York,65-74,Female,Black,843,78,4700470.0
+Vermont,65-74,Female,Other,3,0,1420.0
+Connecticut,65-74,Female,Other,30,3,122850.0
+Missouri,75-84,Male,Other,13,1,38630.0
+Kansas,65-74,Female,Hispanic,2,0,4470.0
+Utah,85+,Female,White,254,33,1824870.0
+Utah,65-74,Female,Other,16,1,41130.0
+Illinois,75-84,Female,Hispanic,75,7,468710.0
+Colorado,75-84,Male,Hispanic,29,3,215100.0
+Ohio,65-74,Male,Other,51,2,119050.0
+Ohio,<65,Male,Hispanic,4,0,15550.0
+South Dakota,65-74,Female,White,319,34,1833450.0
+Oklahoma,75-84,Male,Other,62,9,517910.0
+Virginia,85+,Female,Hispanic,5,0,16960.0
+New Hampshire,<65,Female,Black,8,0,23650.0
+Minnesota,65-74,Female,White,1726,153,9066500.0
+Minnesota,75-84,Male,White,1242,130,7256660.0
+Maryland,65-74,Male,Black,359,34,1998130.0
+Maryland,65-74,Male,Hispanic,5,1,23080.0
+Nevada,<65,Female,White,235,27,1322360.0
+Wyoming,<65,Female,White,55,7,396650.0
+Nevada,75-84,Male,Other,32,1,135600.0
+Wyoming,65-74,Male,Other,10,1,60040.0
+Iowa,<65,Female,White,445,50,2735480.0
+New Mexico,<65,Male,White,166,13,809410.0
+California,75-84,Female,White,6605,646,38197160.0
+New Jersey,85+,Female,Other,56,4,259840.0
+California,<65,Female,Black,532,66,3661350.0
+Arkansas,75-84,Female,Black,93,12,705360.0
+Arkansas,65-74,Female,Black,131,8,563320.0
+Arkansas,75-84,Male,Black,60,5,294650.0
+Arizona,75-84,Female,White,1489,149,8738900.0
+New York,85+,Female,Hispanic,127,21,1031590.0
+Georgia,65-74,Male,Black,530,60,3519900.0
+Kansas,65-74,Female,White,1070,75,5348230.0
+West Virginia,85+,Female,Black,4,0,14290.0
+Idaho,65-74,Male,Hispanic,3,1,19290.0
+Idaho,75-84,Male,Other,3,0,11700.0
+District of Columbia,65-74,Female,White,90,5,324470.0
+Colorado,<65,Male,Hispanic,56,6,333540.0
+Nebraska,65-74,Male,Other,9,2,64360.0
+Indiana,65-74,Female,White,2510,184,12054460.0
+Oklahoma,<65,Female,Black,65,7,422830.0
+Kentucky,85+,Female,Other,4,1,26570.0
+Tennessee,<65,Male,White,1010,129,6717120.0
+Tennessee,65-74,Male,Other,37,6,335370.0
+Other,<65,Female,Black,56,7,290340.0
+Tennessee,85+,Male,Black,47,10,350780.0
+Other,85+,Female,Black,26,3,123860.0
+Wisconsin,75-84,Male,Hispanic,15,3,104550.0
+Mississippi,65-74,Male,Black,255,35,1774520.0
+Wisconsin,85+,Male,Black,9,1,70030.0
+Virginia,<65,Female,Black,400,57,3145570.0
+Alaska,65-74,Female,Black,4,0,3280.0
+South Carolina,75-84,Female,White,1486,150,9358950.0
+New Hampshire,65-74,Female,White,672,62,3400340.0
+South Carolina,65-74,Female,Black,496,39,2538210.0
+New Hampshire,75-84,Female,Other,9,0,34690.0
+Delaware,<65,Male,White,138,19,946470.0
+Delaware,75-84,Female,Black,38,4,162310.0
+Delaware,<65,Female,Black,44,3,219830.0
+Delaware,85+,Male,Black,16,0,68290.0
+Maryland,<65,Female,Black,301,34,2142610.0
+Nevada,<65,Male,Other,6,0,27550.0
+New Mexico,65-74,Male,Black,12,2,74410.0
+New Jersey,65-74,Female,White,2864,241,15266480.0
+Texas,65-74,Male,Other,186,13,781210.0
+Texas,65-74,Female,Other,232,24,1229110.0
+Montana,85+,Male,White,99,11,734180.0
+North Carolina,75-84,Female,Other,48,9,484140.0
+Alabama,65-74,Female,Other,18,2,71480.0
+Alabama,65-74,Male,Black,282,24,1443450.0
+Florida,<65,Male,Hispanic,156,20,1184910.0
+Florida,75-84,Male,Hispanic,221,23,1261220.0
+Missouri,65-74,Male,White,1932,189,11108150.0
+Missouri,65-74,Female,White,2475,216,13466860.0
+Georgia,75-84,Male,White,1672,183,10455770.0
+Missouri,75-84,Male,Black,84,7,458810.0
+Pennsylvania,65-74,Male,Black,210,20,1086470.0
+Kansas,<65,Female,Other,15,4,141640.0
+Idaho,<65,Female,White,187,16,1013920.0
+Illinois,85+,Male,Hispanic,13,3,104790.0
+Michigan,65-74,Male,Other,73,6,360780.0
+District of Columbia,65-74,Male,Black,65,8,417760.0
+Nebraska,75-84,Male,White,533,53,3246870.0
+Ohio,65-74,Female,Hispanic,10,2,79690.0
+Indiana,65-74,Male,White,2155,194,11147620.0
+Louisiana,75-84,Female,Black,355,41,2097410.0
+Indiana,75-84,Male,Hispanic,5,0,12810.0
+Oklahoma,65-74,Female,White,1451,121,7782500.0
+Hawaii,65-74,Female,Other,259,19,1052720.0
+Hawaii,<65,Female,White,37,5,263720.0
+Tennessee,<65,Female,White,1199,161,8225910.0
+Other,75-84,Male,Hispanic,103,5,338050.0
+Virginia,85+,Female,Other,20,0,71510.0
+Massachusetts,75-84,Male,White,1608,167,9739400.0
+Alaska,65-74,Female,White,159,10,717830.0
+Alaska,75-84,Male,White,51,1,139160.0
+New Hampshire,75-84,Female,White,482,47,2820970.0
+South Carolina,85+,Male,Black,54,5,285610.0
+Minnesota,85+,Female,Other,8,1,65070.0
+Maryland,65-74,Female,White,1674,135,8606140.0
+Maine,<65,Female,Other,3,0,8590.0
+Iowa,65-74,Female,Black,6,1,36020.0
+North Dakota,<65,Male,Other,9,1,51720.0
+North Dakota,75-84,Female,Other,9,0,67460.0
+New Jersey,75-84,Female,White,3050,323,19134240.0
+New Jersey,<65,Male,White,751,82,4751980.0
+New Jersey,75-84,Female,Other,86,3,315010.0
+New Jersey,<65,Male,Black,205,27,1422520.0
+New Jersey,<65,Female,Black,268,33,1787650.0
+Texas,65-74,Female,White,7072,578,37286080.0
+Texas,<65,Male,Other,66,5,463750.0
+Arkansas,75-84,Male,Other,10,3,128930.0
+Montana,85+,Female,White,243,30,1876620.0
+Arizona,<65,Female,Other,47,6,313700.0
+Alabama,85+,Male,Black,52,6,358650.0
+Montana,75-84,Male,Other,7,0,19020.0
+Florida,75-84,Female,Hispanic,396,37,2124300.0
+New York,65-74,Male,Hispanic,134,15,822590.0
+Rhode Island,65-74,Female,Hispanic,15,2,67940.0
+Rhode Island,65-74,Female,Black,10,0,28880.0
+Georgia,65-74,Male,White,2323,204,12299950.0
+Connecticut,65-74,Male,Other,45,1,163590.0
+Georgia,75-84,Male,Hispanic,11,1,64580.0
+Georgia,65-74,Female,Other,70,3,269690.0
+West Virginia,<65,Female,Black,39,4,240980.0
+Colorado,65-74,Female,Other,48,1,163670.0
+Colorado,75-84,Male,White,808,71,4317360.0
+Colorado,<65,Female,Hispanic,24,3,205830.0
+District of Columbia,75-84,Female,Black,127,16,844640.0
+Ohio,75-84,Female,White,3926,412,23871300.0
+Indiana,85+,Male,White,680,84,4581960.0
+South Dakota,<65,Male,Other,25,5,173490.0
+Oregon,65-74,Male,White,1061,90,4945570.0
+Oregon,<65,Male,Other,19,2,83980.0
+Kentucky,<65,Male,Other,6,0,8110.0
+Other,65-74,Female,Hispanic,102,6,440510.0
+Tennessee,85+,Female,Black,120,10,687940.0
+Tennessee,65-74,Male,Black,165,24,1418970.0
+Other,85+,Female,Other,11,0,25600.0
+Mississippi,85+,Female,White,491,81,4041150.0
+Virginia,85+,Female,Black,239,29,1740720.0
+Massachusetts,65-74,Female,White,2197,167,10602370.0
+Alaska,<65,Female,Black,7,2,83860.0
+South Carolina,<65,Female,White,639,68,3717630.0
+New Hampshire,65-74,Male,Black,5,0,8700.0
+Delaware,65-74,Female,White,451,37,2208620.0
+Delaware,65-74,Female,Black,59,4,282760.0
+Delaware,65-74,Female,Other,10,0,18520.0
+Delaware,75-84,Male,Other,1,0,590.0
+Maryland,<65,Female,Other,18,0,43700.0
+Maine,65-74,Male,White,591,43,2788660.0
+Nevada,65-74,Male,Other,34,0,98230.0
+Iowa,75-84,Female,Other,7,1,63100.0
+North Dakota,75-84,Male,White,219,23,1380730.0
+California,85+,Male,Other,412,50,2488630.0
+New Jersey,85+,Male,Other,31,7,310060.0
+Arkansas,75-84,Male,White,789,77,4416890.0
+Arkansas,<65,Male,White,484,46,2533710.0
+Texas,<65,Female,Black,682,89,4524670.0
+Alabama,85+,Female,Black,160,22,1164650.0
+North Carolina,65-74,Female,Hispanic,11,5,200150.0
+Florida,85+,Female,White,4146,510,28534670.0
+Rhode Island,75-84,Female,White,324,33,1995440.0
+New York,65-74,Male,Black,492,57,3066840.0
+Georgia,65-74,Female,Black,775,63,3724050.0
+Connecticut,85+,Male,Other,5,1,42460.0
+West Virginia,75-84,Female,Black,27,4,159990.0
+Pennsylvania,<65,Male,Other,41,5,291000.0
+Kansas,75-84,Female,Hispanic,2,1,20310.0
+Illinois,65-74,Female,White,4365,390,23424000.0
+Idaho,65-74,Female,White,562,36,2472750.0
+Illinois,<65,Female,Black,486,56,3199910.0
+Illinois,65-74,Female,Black,599,55,3129970.0
+Colorado,<65,Female,Black,32,7,297020.0
+Ohio,85+,Female,Black,167,19,979360.0
+Nebraska,<65,Male,Hispanic,2,0,14750.0
+Oregon,75-84,Female,White,997,88,5148890.0
+Kentucky,65-74,Female,White,1950,160,10400810.0
+Oregon,75-84,Male,Other,26,0,75280.0
+Tennessee,65-74,Female,Other,37,4,333770.0
+Other,<65,Female,Hispanic,99,10,579370.0
+Virginia,85+,Female,White,1295,145,8264570.0
+Virginia,75-84,Male,Black,253,22,1373940.0
+Virginia,85+,Male,Black,85,5,466720.0
+Massachusetts,65-74,Male,Other,88,9,526540.0
+Alaska,65-74,Female,Other,53,5,288660.0
+South Carolina,65-74,Female,Hispanic,4,0,5050.0
+South Carolina,<65,Male,Other,23,9,331500.0
+Delaware,85+,Male,White,86,20,859680.0
+Maryland,65-74,Male,Other,92,8,390250.0
+Maine,85+,Female,White,328,36,1786070.0
+Maine,<65,Female,White,318,37,2060360.0
+Nevada,85+,Female,White,262,34,1785550.0
+Wyoming,65-74,Male,White,237,13,973150.0
+New Mexico,65-74,Male,Hispanic,32,3,206040.0
+New Jersey,85+,Female,Hispanic,35,0,146110.0
+Texas,<65,Female,Hispanic,254,27,1688630.0
+North Carolina,85+,Male,White,674,88,4946950.0
+Alabama,85+,Female,White,871,109,5873240.0
+Arizona,85+,Male,White,478,55,3171220.0
+Alabama,75-84,Male,Black,144,20,1140270.0
+North Carolina,75-84,Male,Hispanic,3,0,5450.0
+Florida,75-84,Male,Other,80,11,604120.0
+Vermont,<65,Male,White,93,6,375450.0
+New York,85+,Male,Other,57,10,580250.0
+Rhode Island,85+,Female,Other,2,0,1370.0
+Georgia,85+,Male,White,545,73,3909280.0
+Georgia,65-74,Male,Other,50,7,334600.0
+West Virginia,85+,Male,White,190,21,1225910.0
+Pennsylvania,85+,Male,Other,12,0,37130.0
+Pennsylvania,<65,Female,Hispanic,40,5,294430.0
+Pennsylvania,65-74,Female,Other,69,6,348750.0
+Illinois,75-84,Female,Black,482,75,4155490.0
+Illinois,85+,Female,Black,230,38,2072930.0
+Idaho,<65,Male,Hispanic,1,0,2710.0
+Utah,65-74,Male,Black,3,0,4650.0
+Idaho,75-84,Female,Hispanic,6,1,35520.0
+Michigan,<65,Male,Black,441,46,2794980.0
+Michigan,85+,Female,Other,12,0,28850.0
+District of Columbia,85+,Male,Black,30,8,276380.0
+Ohio,65-74,Female,Other,52,8,388250.0
+Louisiana,85+,Female,White,648,97,4987490.0
+Louisiana,<65,Male,Other,12,1,40340.0
+Washington,75-84,Male,Black,9,0,12280.0
+Oregon,65-74,Female,Other,54,4,232730.0
+Tennessee,85+,Male,White,524,69,3455480.0
+Mississippi,<65,Male,White,402,38,2055530.0
+Virginia,65-74,Male,Black,418,47,2598060.0
+Massachusetts,65-74,Female,Black,91,3,402940.0
+New Hampshire,<65,Male,White,177,19,1052260.0
+South Carolina,65-74,Male,Black,359,36,2131480.0
+Minnesota,<65,Male,Black,40,8,293890.0
+Delaware,65-74,Male,Black,56,6,431690.0
+Maryland,65-74,Male,White,1342,129,7403650.0
+Maryland,<65,Male,Other,23,3,103330.0
+Iowa,<65,Female,Black,14,2,146940.0
+North Dakota,85+,Female,White,191,25,1292330.0
+New Jersey,65-74,Female,Black,443,29,2189620.0
+California,65-74,Male,Black,357,33,2236610.0
+Arkansas,65-74,Female,Hispanic,8,0,23560.0
+Montana,75-84,Male,White,258,33,1681310.0
+North Carolina,75-84,Male,White,2003,231,12721700.0
+Florida,75-84,Male,White,5380,554,33961770.0
+New York,75-84,Female,Other,283,17,1375140.0
+New York,75-84,Female,Hispanic,244,25,1382370.0
+Rhode Island,75-84,Female,Black,7,0,22010.0
+Connecticut,65-74,Female,White,1273,94,6422890.0
+Georgia,75-84,Female,Other,31,2,103440.0
+Georgia,75-84,Female,Black,485,51,2761940.0
+Connecticut,<65,Male,Other,11,1,52840.0
+Missouri,65-74,Male,Hispanic,7,0,16730.0
+Pennsylvania,85+,Female,White,3288,410,22956220.0
+Kansas,75-84,Male,White,878,81,5201420.0
+West Virginia,75-84,Male,White,557,78,4153030.0
+Kansas,<65,Female,Black,49,8,318200.0
+Pennsylvania,<65,Female,Black,268,31,1788610.0
+Pennsylvania,65-74,Male,Hispanic,6,0,18410.0
+Kansas,85+,Female,Other,16,2,101870.0
+West Virginia,65-74,Female,Other,3,1,21330.0
+District of Columbia,65-74,Male,White,83,6,432970.0
+Michigan,75-84,Male,Black,165,18,1042830.0
+Ohio,85+,Male,White,1181,139,7895520.0
+Ohio,<65,Male,Other,38,3,148720.0
+Louisiana,65-74,Male,White,1082,81,5572390.0
+South Dakota,65-74,Male,Other,19,4,151910.0
+Oklahoma,85+,Female,Other,32,1,131520.0
+Washington,<65,Female,Other,65,6,423350.0
+Oregon,75-84,Male,White,720,62,3578880.0
+Hawaii,85+,Female,White,64,2,265480.0
+Oregon,65-74,Female,Hispanic,12,0,18900.0
+Other,65-74,Female,White,720,55,3541620.0
+Other,65-74,Male,White,518,38,2226890.0
+Other,<65,Female,White,348,19,1679580.0
+Other,65-74,Female,Black,79,5,282160.0
+Wisconsin,<65,Male,Black,71,10,552110.0
+Virginia,65-74,Male,White,2294,216,12642760.0
+Massachusetts,85+,Female,White,1618,197,10670880.0
+Massachusetts,65-74,Male,Black,78,10,485480.0
+Massachusetts,75-84,Male,Hispanic,14,1,59550.0
+South Carolina,85+,Female,White,748,97,5111090.0
+Minnesota,85+,Female,Black,4,0,17370.0
+Maryland,75-84,Male,Hispanic,6,0,13690.0
+Maine,75-84,Female,White,657,71,4074400.0
+New Mexico,<65,Female,White,251,31,1461810.0
+New Mexico,<65,Male,Black,2,0,2730.0
+California,65-74,Male,Other,1032,85,4943950.0
+California,<65,Female,Hispanic,338,36,2033430.0
+New Jersey,85+,Male,Black,60,11,576120.0
+New Jersey,85+,Male,Hispanic,10,0,39210.0
+Arkansas,75-84,Female,White,1081,106,6381390.0
+Arizona,65-74,Male,Other,60,2,189810.0
+Montana,<65,Male,Other,29,1,79390.0
+Montana,75-84,Female,Other,6,0,34370.0
+North Carolina,75-84,Female,Hispanic,2,0,3200.0
+Florida,85+,Male,Hispanic,142,15,883970.0
+Florida,<65,Male,Black,496,64,3515290.0
+New York,65-74,Female,White,5392,413,26511080.0
+New York,65-74,Female,Other,392,24,1646890.0
+Vermont,75-84,Female,White,275,30,1442850.0
+Missouri,<65,Female,Black,226,28,1340530.0
+West Virginia,75-84,Female,White,794,72,4699100.0
+West Virginia,65-74,Male,Black,22,3,283030.0
+Pennsylvania,85+,Female,Hispanic,7,2,64700.0
+Illinois,85+,Male,Other,33,1,121670.0
+District of Columbia,85+,Male,White,27,3,177110.0
+Michigan,65-74,Female,Hispanic,19,1,41600.0
+Nebraska,<65,Female,White,213,30,1554190.0
+Nebraska,75-84,Female,Black,6,0,19580.0
+Nebraska,85+,Female,Other,3,0,15950.0
+Oklahoma,75-84,Female,Black,60,4,319630.0
+Oklahoma,<65,Male,Black,59,4,266950.0
+Oklahoma,<65,Male,Other,83,7,365780.0
+Oklahoma,65-74,Male,Hispanic,5,0,24850.0
+Hawaii,75-84,Male,White,67,4,296760.0
+Hawaii,85+,Male,Other,103,13,808680.0
+Mississippi,<65,Female,White,420,50,2915220.0
+Virginia,<65,Female,White,779,69,4151710.0
+Massachusetts,<65,Female,White,988,110,6333910.0
+Massachusetts,75-84,Female,Black,74,6,526690.0
+Delaware,85+,Female,White,174,19,1255150.0
+Nevada,65-74,Female,White,693,60,4005200.0
+Nevada,65-74,Female,Hispanic,26,2,132830.0
+New Mexico,75-84,Male,Hispanic,44,7,359720.0
+New Jersey,65-74,Male,Hispanic,63,4,316120.0
+Arkansas,65-74,Male,White,1149,101,5834210.0
+Texas,75-84,Male,Hispanic,306,43,2083360.0
+Alabama,85+,Male,White,407,72,3506800.0
+North Carolina,75-84,Female,Black,510,46,2893100.0
+Florida,75-84,Female,Other,125,13,630430.0
+Rhode Island,65-74,Female,White,319,26,1437340.0
+Vermont,<65,Female,White,103,8,519160.0
+Rhode Island,<65,Female,Hispanic,2,1,24970.0
+New York,<65,Male,Hispanic,162,12,721030.0
+Georgia,<65,Male,Black,519,57,3495210.0
+Georgia,<65,Female,Black,630,81,4428010.0
+Pennsylvania,75-84,Male,Black,129,21,981200.0
+Illinois,75-84,Male,White,2769,321,18155330.0
+Ohio,85+,Male,Black,69,8,607290.0
+Nebraska,65-74,Male,Black,14,2,99520.0
+Indiana,65-74,Male,Other,15,2,94760.0
+South Dakota,75-84,Female,Other,6,0,16200.0
+Oklahoma,65-74,Male,Other,101,18,897760.0
+Hawaii,75-84,Female,Other,284,21,1238090.0
+Hawaii,65-74,Male,White,152,9,640690.0
+Kentucky,75-84,Female,Black,65,3,247290.0
+Kentucky,65-74,Male,Black,72,15,736180.0
+Kentucky,<65,Female,Black,79,5,404390.0
+Oregon,65-74,Male,Hispanic,4,0,18980.0
+Mississippi,65-74,Male,White,905,85,4701230.0
+Virginia,75-84,Female,Other,78,7,480730.0
+Massachusetts,75-84,Female,White,2370,221,12816680.0
+Delaware,75-84,Female,White,350,33,1890790.0
+Delaware,65-74,Male,White,367,25,1689360.0
+Delaware,<65,Female,White,92,17,828180.0
+Maryland,<65,Female,White,380,41,2486940.0
+Maryland,65-74,Female,Black,549,58,3666090.0
+Maine,85+,Male,White,190,14,1164930.0
+Texas,<65,Female,Other,90,8,574090.0
+Texas,85+,Male,Hispanic,108,10,627680.0
+Arkansas,65-74,Female,Other,8,0,22650.0
+North Carolina,<65,Female,Other,60,10,354370.0
+Montana,65-74,Female,White,458,41,2163610.0
+Georgia,65-74,Female,White,2912,258,15573260.0
+Connecticut,85+,Female,White,983,97,6122540.0
+Connecticut,85+,Male,White,494,60,3208070.0
+Connecticut,85+,Male,Hispanic,2,0,570.0
+Kansas,65-74,Male,White,987,73,4583880.0
+Kansas,65-74,Male,Other,16,2,72340.0
+Kansas,85+,Female,Black,30,3,147530.0
+Illinois,85+,Male,White,1442,188,10107640.0
+Idaho,85+,Male,White,136,19,854970.0
+Idaho,<65,Male,White,188,25,1517730.0
+Utah,<65,Male,White,201,18,952690.0
+Utah,75-84,Female,Other,5,0,12260.0
+District of Columbia,<65,Female,Black,43,3,211100.0
+Ohio,85+,Female,Other,24,1,94460.0
+Nebraska,<65,Female,Other,4,0,10420.0
+Louisiana,75-84,Female,White,1238,143,7851780.0
+South Dakota,85+,Male,White,120,9,770810.0
+Louisiana,85+,Female,Black,177,34,1793960.0
+Indiana,85+,Female,Black,75,6,392850.0
+Louisiana,85+,Male,Other,2,0,9260.0
+Oklahoma,65-74,Female,Other,163,19,1104180.0
+Hawaii,85+,Female,Other,176,18,974780.0
+Hawaii,<65,Male,White,26,2,140470.0
+Kentucky,85+,Male,Black,24,2,183560.0
+Oregon,<65,Male,Hispanic,5,0,5080.0
+Tennessee,65-74,Male,White,2109,165,10423930.0
+Other,65-74,Male,Black,64,3,175310.0
+Wisconsin,75-84,Female,White,1990,188,11540850.0
+Wisconsin,75-84,Female,Black,69,7,453910.0
+Massachusetts,75-84,Female,Other,56,1,202550.0
+Alaska,75-84,Male,Other,19,1,103500.0
+Minnesota,75-84,Female,White,1642,171,9866430.0
+Minnesota,75-84,Female,Other,23,0,90930.0
+Minnesota,<65,Female,Hispanic,3,0,29130.0
+Maryland,85+,Female,White,1106,143,7891150.0
+Maryland,75-84,Male,Other,56,4,230250.0
+Maryland,85+,Male,White,473,72,3409730.0
+Maryland,85+,Female,Hispanic,5,1,30490.0
+New Mexico,75-84,Female,Black,20,0,47210.0
+California,<65,Female,White,2333,258,15082030.0
+New Jersey,<65,Female,White,817,84,5101620.0
+California,<65,Male,Other,326,33,1838790.0
+New Jersey,85+,Female,Black,118,14,694980.0
+Texas,65-74,Female,Black,835,94,5369700.0
+Arkansas,75-84,Female,Other,13,0,49400.0
+Alabama,75-84,Male,White,1216,133,8125340.0
+Arizona,75-84,Female,Other,57,10,515240.0
+Arizona,75-84,Female,Black,32,5,165520.0
+New York,<65,Female,White,1773,193,10927730.0
+Rhode Island,75-84,Female,Other,6,0,16790.0
+New York,<65,Female,Black,573,68,3431750.0
+New York,85+,Male,Black,110,23,1135860.0
+Georgia,<65,Female,White,899,101,5750980.0
+Connecticut,75-84,Female,White,1366,133,8161150.0
+Missouri,65-74,Female,Other,27,0,59220.0
+Connecticut,<65,Female,Black,79,8,439020.0
+Missouri,85+,Male,Black,32,7,265580.0
+Pennsylvania,75-84,Male,Other,50,6,256310.0
+Illinois,65-74,Male,White,3507,287,17810700.0
+Colorado,65-74,Female,White,1418,102,6846250.0
+Michigan,<65,Male,Hispanic,32,4,168240.0
+Ohio,65-74,Male,Black,288,34,2011760.0
+Louisiana,75-84,Male,Other,10,0,23050.0
+Washington,65-74,Male,Other,108,10,531740.0
+Oregon,65-74,Female,White,1213,92,6126300.0
+Oregon,<65,Female,Other,26,3,136630.0
+Other,85+,Male,White,86,5,401080.0
+Other,75-84,Male,Black,61,6,367660.0
+Wisconsin,65-74,Male,Hispanic,7,0,17030.0
+Wisconsin,85+,Male,Other,3,0,3470.0
+Virginia,75-84,Male,Hispanic,7,0,43770.0
+Massachusetts,65-74,Female,Other,92,9,451690.0
+Alaska,75-84,Female,White,98,11,631560.0
+Massachusetts,85+,Female,Other,43,6,295210.0
+Massachusetts,<65,Male,Hispanic,47,5,283270.0
+Minnesota,65-74,Male,White,1479,125,8068220.0
+Nevada,85+,Female,Hispanic,5,0,25270.0
+Iowa,65-74,Female,White,1440,124,7550400.0
+New Mexico,85+,Male,White,145,10,686170.0
+New Mexico,85+,Male,Other,8,0,25400.0
+California,75-84,Female,Hispanic,648,62,3644710.0
+North Carolina,<65,Male,White,1101,101,6440250.0
+North Carolina,<65,Male,Hispanic,6,0,7960.0
+Florida,<65,Female,Other,57,6,356660.0
+Rhode Island,85+,Female,Hispanic,2,0,2570.0
+Missouri,85+,Female,White,1307,136,7897540.0
+Connecticut,<65,Female,Other,24,4,178680.0
+Missouri,65-74,Female,Hispanic,5,0,22950.0
+Missouri,<65,Male,Other,15,4,122270.0
+Georgia,65-74,Female,Hispanic,10,0,27710.0
+Pennsylvania,85+,Male,White,1537,203,10735220.0
+Pennsylvania,65-74,Male,Other,69,6,297640.0
+Illinois,75-84,Female,White,4059,484,25340270.0
+Illinois,85+,Female,White,2633,343,18321580.0
+Illinois,75-84,Male,Other,103,8,645150.0
+Colorado,85+,Male,White,313,35,2053650.0
+District of Columbia,85+,Female,White,39,3,181800.0
+Michigan,65-74,Male,Hispanic,10,3,83980.0
+Colorado,85+,Male,Black,5,0,10820.0
+Nebraska,85+,Male,White,237,25,1402230.0
+Ohio,65-74,Female,Black,402,42,2482220.0
+Nebraska,65-74,Female,Black,28,3,119470.0
+Louisiana,75-84,Male,White,826,87,5204890.0
+Louisiana,85+,Male,White,328,42,2548110.0
+Louisiana,65-74,Male,Black,306,28,1641650.0
+Indiana,75-84,Female,Black,114,16,763120.0
+Oklahoma,<65,Male,White,448,40,2548730.0
+Kentucky,75-84,Female,Other,5,0,16850.0
+Hawaii,75-84,Female,White,81,4,272290.0
+Oregon,75-84,Male,Hispanic,7,0,32640.0
+Oregon,75-84,Male,Black,5,0,18500.0
+Tennessee,75-84,Male,White,1457,158,8774290.0
+Tennessee,85+,Female,Other,3,1,31770.0
+Wisconsin,<65,Male,Hispanic,4,1,30390.0
+Virginia,<65,Male,Other,23,3,117240.0
+Alaska,<65,Female,White,52,4,264520.0
+New Hampshire,85+,Male,White,194,14,846430.0
+Nevada,65-74,Female,Black,79,4,361500.0
+Nevada,<65,Female,Other,18,1,59430.0
+Iowa,65-74,Male,Black,17,2,91070.0
+New Jersey,<65,Female,Hispanic,61,5,318100.0
+Arkansas,85+,Male,White,247,34,1761500.0
+Arizona,65-74,Female,Hispanic,47,4,151830.0
+Arizona,<65,Female,Hispanic,59,6,418790.0
+North Carolina,<65,Female,Black,574,70,4105820.0
+Montana,65-74,Male,Other,18,1,71800.0
+North Carolina,75-84,Male,Other,31,0,98410.0
+North Carolina,65-74,Male,Hispanic,7,0,20790.0
+Florida,65-74,Male,Hispanic,183,19,949410.0
+Florida,<65,Female,Black,559,88,4562080.0
+Rhode Island,65-74,Male,White,293,23,1351980.0
+Rhode Island,65-74,Female,Other,5,0,15330.0
+Georgia,<65,Male,Hispanic,19,4,269960.0
+West Virginia,65-74,Female,White,999,75,5190650.0
+West Virginia,<65,Female,White,480,51,3043230.0
+West Virginia,<65,Male,White,579,49,3036790.0
+Illinois,75-84,Male,Hispanic,39,5,301340.0
+Idaho,85+,Female,Other,1,0,3160.0
+Michigan,75-84,Female,Other,54,2,177610.0
+Colorado,<65,Male,Other,15,5,234550.0
+District of Columbia,65-74,Female,Hispanic,5,1,25640.0
+Ohio,<65,Male,Black,289,42,2195990.0
+Louisiana,<65,Female,Other,4,0,10030.0
+Oregon,85+,Male,White,395,43,2415070.0
+Other,65-74,Female,Other,88,7,422880.0
+Other,<65,Male,Other,72,8,343410.0
+Other,<65,Male,Black,55,2,199520.0
+Tennessee,<65,Male,Other,22,2,187100.0
+Massachusetts,65-74,Female,Hispanic,27,0,74080.0
+Massachusetts,<65,Female,Black,86,5,441370.0
+Massachusetts,85+,Male,Black,5,1,22310.0
+New Hampshire,<65,Male,Black,7,0,16950.0
+Delaware,75-84,Female,Other,3,0,10570.0
+Nevada,75-84,Male,White,455,44,2751240.0
+Nevada,75-84,Male,Black,28,1,98970.0
+Maine,65-74,Female,Other,6,1,46180.0
+Iowa,<65,Male,White,412,44,2465830.0
+New Mexico,65-74,Male,Other,37,2,155000.0
+New Mexico,85+,Male,Hispanic,14,0,60210.0
+North Dakota,75-84,Female,White,295,27,1751180.0
+California,65-74,Female,White,7301,582,36470170.0
+Texas,85+,Female,White,3135,393,20995180.0
+Arkansas,<65,Female,White,542,53,3057530.0
+Alabama,65-74,Female,White,1856,145,9541190.0
+Arizona,75-84,Male,White,1285,129,7664330.0
+Alabama,<65,Male,White,689,68,3970630.0
+Montana,65-74,Male,White,385,22,1710620.0
+New York,75-84,Female,White,5427,532,33097060.0
+Rhode Island,75-84,Male,Hispanic,2,0,3540.0
+Missouri,<65,Male,White,799,87,5102770.0
+Connecticut,65-74,Male,White,995,100,5714650.0
+Missouri,85+,Female,Black,103,17,872280.0
+Connecticut,<65,Female,Hispanic,17,6,294650.0
+Pennsylvania,<65,Male,Hispanic,23,0,59440.0
+Utah,75-84,Female,White,510,41,2670490.0
+Illinois,65-74,Male,Black,403,45,2499690.0
+Illinois,65-74,Male,Hispanic,46,5,207750.0
+Michigan,65-74,Female,Other,103,9,631420.0
+Colorado,<65,Male,Black,14,0,31490.0
+Colorado,85+,Female,Hispanic,10,0,29470.0
+Ohio,65-74,Female,White,4205,370,22507890.0
+Ohio,75-84,Female,Other,38,4,155760.0
+Indiana,65-74,Female,Other,26,0,76770.0
+South Dakota,65-74,Female,Other,14,2,155900.0
+Louisiana,65-74,Female,Other,14,1,45090.0
+Oklahoma,75-84,Female,Other,139,22,1164190.0
+Washington,65-74,Female,Hispanic,13,0,74980.0
+Washington,75-84,Male,Other,45,1,176730.0
+Oregon,<65,Female,White,368,33,1959420.0
+Kentucky,65-74,Female,Other,15,1,55150.0
+Hawaii,65-74,Female,Black,6,0,31040.0
+Other,<65,Female,Other,83,9,442780.0
+Tennessee,65-74,Female,Black,309,33,1717300.0
+Tennessee,75-84,Female,Black,207,22,1296130.0
+Tennessee,75-84,Female,Other,8,0,16850.0
+Other,<65,Male,Hispanic,123,10,619970.0
+Other,85+,Male,Other,6,0,12110.0
+Wisconsin,65-74,Male,White,1616,150,8339520.0
+Mississippi,65-74,Female,White,1138,136,7041190.0
+Wisconsin,<65,Female,Black,116,13,813330.0
+Virginia,75-84,Female,White,2408,238,14405180.0
+Virginia,75-84,Male,Other,47,7,340850.0
+Virginia,<65,Male,Hispanic,3,0,3370.0
+South Carolina,75-84,Female,Other,3,0,3810.0
+Minnesota,<65,Male,Hispanic,1,0,4330.0
+Wyoming,65-74,Female,White,255,10,858890.0
+California,85+,Female,Black,237,21,1544910.0
+California,75-84,Male,Black,221,19,1054310.0
+Arkansas,65-74,Male,Black,123,11,750100.0
+Texas,75-84,Male,Other,83,2,295240.0
+Arkansas,<65,Male,Hispanic,4,1,22140.0
+Alabama,65-74,Male,Other,14,1,46730.0
+Arizona,65-74,Female,Black,41,1,131410.0
+Florida,<65,Male,White,1646,191,10817640.0
+Florida,65-74,Female,Black,685,67,4331330.0
+Vermont,85+,Male,White,59,3,269860.0
+Georgia,<65,Female,Other,11,0,27880.0
+Utah,<65,Female,White,210,25,1338090.0
+Idaho,<65,Female,Hispanic,8,1,65770.0
+Colorado,75-84,Male,Other,18,1,107690.0
+District of Columbia,85+,Female,Black,90,13,689640.0
+District of Columbia,<65,Male,White,7,0,12220.0
+Ohio,85+,Female,White,2360,281,15732800.0
+Nebraska,<65,Female,Black,29,2,98960.0
+Indiana,85+,Female,White,1284,147,8341580.0
+Indiana,75-84,Male,Black,72,9,374400.0
+Oklahoma,85+,Male,White,343,49,2376540.0
+Oklahoma,75-84,Male,Hispanic,17,2,111140.0
+Washington,85+,Female,Black,10,0,25690.0
+Kentucky,75-84,Female,White,1667,183,10186510.0
+Hawaii,<65,Female,Other,32,0,95680.0
+Oregon,65-74,Male,Black,11,1,34700.0
+Other,75-84,Male,Other,44,5,252500.0
+Other,85+,Female,Hispanic,104,11,602210.0
+Mississippi,85+,Male,White,199,27,1487970.0
+Wisconsin,65-74,Male,Other,25,5,206340.0
+Alaska,65-74,Male,White,181,16,1001170.0
+New Hampshire,75-84,Female,Black,9,0,15710.0
+Delaware,75-84,Male,White,253,27,1528900.0
+Minnesota,65-74,Male,Black,35,1,179950.0
+Maryland,<65,Male,Hispanic,5,0,8210.0
+Wyoming,75-84,Male,White,121,9,514500.0
+Iowa,65-74,Female,Other,15,2,68270.0
+California,75-84,Male,Other,809,60,3813750.0
+California,65-74,Female,Black,550,57,3026080.0
+New Jersey,75-84,Male,Black,182,17,1069270.0
+Texas,75-84,Male,Black,293,24,1557190.0
+Arizona,<65,Male,Other,67,9,478050.0
+Alabama,<65,Female,Other,3,0,6370.0
+Arizona,75-84,Male,Black,16,3,101770.0
+New York,<65,Female,Other,130,10,785520.0
+Vermont,<65,Male,Other,1,0,910.0
+Connecticut,75-84,Male,Other,21,2,120910.0
+Missouri,85+,Male,White,569,71,3909700.0
+Connecticut,65-74,Male,Hispanic,12,2,76330.0
+Connecticut,<65,Male,Black,67,3,219460.0
+Kansas,<65,Female,White,364,40,2633950.0
+Pennsylvania,75-84,Female,Black,298,36,1903310.0
+West Virginia,<65,Male,Black,33,4,188100.0
+West Virginia,<65,Female,Other,6,1,30340.0
+Illinois,75-84,Male,Black,222,31,1587870.0
+Utah,75-84,Female,Hispanic,9,0,42200.0
+Utah,65-74,Female,Hispanic,5,0,4970.0
+Michigan,<65,Female,White,1284,134,8029100.0
+Colorado,<65,Female,Other,21,2,107750.0
+Nebraska,75-84,Female,White,695,72,4135070.0
+Nebraska,<65,Male,Black,20,1,96140.0
+South Dakota,75-84,Male,Other,9,1,44120.0
+Other,75-84,Female,Hispanic,198,25,1171530.0
+Wisconsin,75-84,Female,Other,21,2,94340.0
+Massachusetts,65-74,Male,Hispanic,13,1,35960.0
+New Hampshire,65-74,Male,White,568,40,2638720.0
+Nevada,85+,Male,White,137,15,887130.0
+Iowa,<65,Male,Black,21,5,219150.0
+New Mexico,<65,Male,Other,58,11,522090.0
+New Mexico,65-74,Female,Other,80,6,467720.0
+New Mexico,<65,Female,Hispanic,18,3,116560.0
+New Mexico,85+,Female,Other,35,6,216250.0
+California,75-84,Female,Other,1237,93,6424970.0
+California,<65,Male,Hispanic,397,41,2286870.0
+Texas,65-74,Male,Black,576,57,3254020.0
+Arkansas,85+,Female,Black,74,9,612620.0
+Arkansas,<65,Male,Black,183,17,979660.0
+North Carolina,65-74,Female,White,3385,266,17457960.0
+Florida,<65,Female,Hispanic,150,15,950810.0
+New York,<65,Male,White,1868,191,10939930.0
+New York,85+,Male,Hispanic,85,10,546120.0
+Georgia,75-84,Male,Black,188,15,1019030.0
+Pennsylvania,65-74,Female,Black,344,31,1934190.0
+Kansas,75-84,Male,Other,10,2,127780.0
+Illinois,75-84,Female,Other,107,12,575780.0
+Utah,85+,Female,Other,5,2,87590.0
+Michigan,85+,Female,White,1990,227,12776120.0
+Michigan,65-74,Male,White,3188,253,16385020.0
+Colorado,65-74,Male,Black,30,1,164780.0
+Ohio,75-84,Male,Other,28,7,298080.0
+South Dakota,85+,Female,White,195,16,1043350.0
+Louisiana,85+,Male,Black,34,4,208500.0
+Indiana,65-74,Female,Black,188,18,1083870.0
+Indiana,75-84,Male,Other,3,0,10700.0
+Washington,75-84,Male,White,1408,140,8558150.0
+Washington,<65,Male,Black,55,2,185880.0
+Kentucky,75-84,Male,Black,37,3,144960.0
+Other,75-84,Female,Other,42,3,150730.0
+Wisconsin,<65,Female,White,708,64,4094630.0
+Mississippi,75-84,Female,Other,4,0,16240.0
+Virginia,<65,Female,Other,28,5,418470.0
+Massachusetts,<65,Female,Other,55,4,255440.0
+Maryland,75-84,Female,Hispanic,10,1,45100.0
+Maryland,75-84,Male,Black,269,34,1742800.0
+Nevada,65-74,Male,White,663,62,3782980.0
+Nevada,75-84,Male,Hispanic,6,1,23920.0
+California,85+,Male,Hispanic,151,23,1140870.0
+Texas,85+,Female,Hispanic,230,32,1794940.0
+Arkansas,65-74,Male,Other,22,3,162240.0
+Texas,85+,Male,Other,20,3,121440.0
+Alabama,65-74,Male,White,1625,160,9677000.0
+Alabama,65-74,Female,Black,397,50,2311110.0
+Montana,65-74,Female,Other,25,3,154940.0
+Arizona,85+,Female,Black,22,2,123460.0
+Montana,<65,Female,Other,13,0,45320.0
+Florida,75-84,Female,White,6606,685,40945010.0
+Florida,85+,Female,Black,254,31,2016620.0
+New York,65-74,Male,White,4301,391,23714980.0
+New York,75-84,Female,Black,640,58,3684130.0
+Georgia,75-84,Female,Hispanic,9,0,24320.0
+Georgia,85+,Female,Black,280,31,1691410.0
+Connecticut,65-74,Female,Black,123,10,580980.0
+Kansas,75-84,Female,White,1138,111,6754320.0
+Pennsylvania,85+,Male,Black,59,11,432070.0
+West Virginia,75-84,Male,Black,3,0,12650.0
+Kansas,<65,Female,Hispanic,4,0,10090.0
+Kansas,85+,Male,Black,2,0,1970.0
+Idaho,65-74,Male,White,564,53,3031700.0
+Illinois,<65,Male,Black,343,40,2203880.0
+Illinois,65-74,Female,Hispanic,46,5,274040.0
+Utah,<65,Male,Hispanic,5,0,17430.0
+Michigan,<65,Male,White,1235,142,7384080.0
+Ohio,<65,Female,Black,379,46,2272670.0
+Ohio,<65,Female,Hispanic,6,0,36380.0
+Nebraska,75-84,Male,Black,9,1,34190.0
+Louisiana,<65,Male,Black,375,43,2485390.0
+Louisiana,75-84,Female,Other,18,3,86090.0
+Oklahoma,75-84,Male,Black,31,4,204600.0
+Kentucky,75-84,Male,White,1237,144,8156180.0
+Oregon,<65,Male,Black,7,0,18830.0
+Other,65-74,Male,Hispanic,86,7,450290.0
+Other,75-84,Female,Black,55,6,312980.0
+Wisconsin,85+,Female,White,1351,131,8216610.0
+Wisconsin,<65,Male,White,560,38,2754280.0
+Mississippi,65-74,Female,Other,32,2,148220.0
+Massachusetts,75-84,Male,Other,46,4,250010.0
+South Carolina,75-84,Male,Black,181,25,1239550.0
+Delaware,65-74,Male,Other,14,0,29420.0
+Nevada,65-74,Female,Other,49,7,393030.0
+Nevada,85+,Male,Black,1,0,20.0
+Iowa,65-74,Male,Other,14,2,61450.0
+Iowa,85+,Female,Black,5,0,6130.0
+North Dakota,65-74,Female,Other,7,0,33300.0
+Arkansas,<65,Female,Other,3,0,5030.0
+Arizona,<65,Female,White,527,40,2924870.0
+North Carolina,65-74,Female,Other,73,3,283940.0
+Arizona,65-74,Female,Other,106,7,440630.0
+Arizona,65-74,Male,Hispanic,49,5,266960.0
+Alabama,75-84,Female,Black,288,25,1663430.0
+New York,<65,Male,Other,146,12,707060.0
+Georgia,85+,Female,White,1172,136,7731670.0
+Connecticut,85+,Female,Black,57,6,293650.0
+Connecticut,85+,Female,Hispanic,12,3,170670.0
+Pennsylvania,85+,Male,Hispanic,6,1,40650.0
+Kansas,85+,Male,Hispanic,3,0,10910.0
+Illinois,<65,Female,White,1113,117,6628760.0
+Utah,65-74,Female,White,751,48,3394480.0
+Idaho,75-84,Male,White,415,37,2176240.0
+Illinois,65-74,Male,Other,140,5,508590.0
+Colorado,65-74,Male,White,1258,109,6462040.0
+Michigan,75-84,Female,Black,334,45,2391130.0
+Louisiana,<65,Male,White,532,78,4151510.0
+Washington,65-74,Male,White,1858,154,9557470.0
+Washington,75-84,Female,Hispanic,14,2,73950.0
+Oklahoma,85+,Female,Black,38,5,381750.0
+Oklahoma,<65,Male,Hispanic,2,0,3610.0
+Oregon,65-74,Male,Other,47,6,243280.0
+Kentucky,85+,Female,Black,34,3,174760.0
+Oregon,65-74,Female,Black,21,0,53240.0
+Virginia,<65,Male,White,780,78,4458530.0
+Alaska,<65,Male,Other,12,2,70990.0
+South Carolina,75-84,Male,Other,8,1,39660.0
+Minnesota,85+,Female,White,1053,113,6377230.0
+Minnesota,<65,Male,White,503,67,3593500.0
+Nevada,75-84,Female,White,461,44,2549330.0
+Wyoming,<65,Male,White,83,6,456000.0
+Iowa,75-84,Male,White,1011,113,6468140.0
+New Jersey,65-74,Female,Hispanic,103,8,473110.0
+Arkansas,<65,Male,Other,15,4,196370.0
+North Carolina,<65,Male,Other,38,1,134820.0
+Arizona,75-84,Male,Hispanic,39,3,182790.0
+Arizona,65-74,Male,Black,48,4,255020.0
+Alabama,75-84,Female,Other,8,0,23340.0
+Florida,85+,Male,White,2399,306,16850130.0
+Florida,85+,Female,Other,40,1,171530.0
+Florida,85+,Female,Hispanic,218,29,1741720.0
+New York,85+,Female,White,3797,496,26097150.0
+Rhode Island,<65,Male,Black,9,3,99300.0
+Rhode Island,65-74,Male,Hispanic,10,1,65260.0
+Rhode Island,<65,Male,Other,3,2,98880.0
+Missouri,65-74,Male,Other,27,2,111680.0
+Georgia,85+,Male,Black,104,13,686380.0
+Connecticut,65-74,Female,Hispanic,12,1,83670.0
+Missouri,85+,Female,Other,4,1,20230.0
+Pennsylvania,75-84,Female,White,4524,442,26193830.0
+West Virginia,65-74,Male,White,754,62,3762420.0
+Kansas,75-84,Female,Black,21,1,142120.0
+Pennsylvania,85+,Female,Other,30,5,190520.0
+Pennsylvania,75-84,Male,Hispanic,15,0,16620.0
+Idaho,85+,Female,White,267,21,1289790.0
+Michigan,65-74,Female,White,3729,313,19184390.0
+Michigan,<65,Female,Hispanic,16,2,110190.0
+Michigan,65-74,Male,Black,412,40,2506840.0
+Indiana,75-84,Female,Other,13,1,154700.0
+Louisiana,<65,Female,White,464,57,2684320.0
+South Dakota,<65,Male,White,81,10,434380.0
+Louisiana,65-74,Female,Black,465,40,2481790.0
+Washington,75-84,Male,Hispanic,12,0,34300.0
+Washington,75-84,Female,Black,29,6,281210.0
+Virginia,75-84,Female,Hispanic,14,2,90100.0
+South Carolina,75-84,Female,Black,358,42,2459160.0
+Maryland,85+,Male,Other,18,2,78790.0
+Nevada,<65,Female,Black,46,8,345970.0
+Nevada,75-84,Female,Hispanic,7,1,31800.0
+Iowa,<65,Male,Other,8,1,68930.0
+North Dakota,65-74,Male,Other,14,0,30750.0
+New Jersey,75-84,Male,White,2196,228,13799860.0
+California,65-74,Male,White,5975,488,30860480.0
+California,<65,Female,Other,303,27,1671360.0
+California,<65,Male,Black,407,52,2701510.0
+California,85+,Male,Black,101,18,667420.0
+New Jersey,65-74,Male,Black,252,23,1287780.0
+Arizona,65-74,Female,White,1981,137,9590470.0
+Rhode Island,65-74,Male,Black,9,0,38600.0
+Georgia,85+,Female,Other,7,2,116700.0
+Missouri,<65,Female,Other,11,0,19390.0
+Connecticut,75-84,Male,Hispanic,10,1,52850.0
+Pennsylvania,<65,Female,Other,30,3,190100.0
+Kansas,75-84,Male,Hispanic,1,0,2060.0
+Illinois,85+,Female,Hispanic,30,2,95110.0
+Colorado,85+,Female,Other,6,0,15810.0
+Colorado,65-74,Male,Hispanic,18,3,97880.0
+Colorado,75-84,Female,Black,19,0,76960.0
+Ohio,<65,Female,White,1366,158,8547140.0
+Ohio,<65,Female,Other,22,3,147450.0
+Ohio,75-84,Female,Hispanic,5,0,12900.0
+Indiana,65-74,Female,Hispanic,5,0,21310.0
+Washington,65-74,Male,Black,43,6,252160.0
+Oregon,75-84,Female,Black,10,1,93630.0
+Other,75-84,Male,White,298,30,1661520.0
+Virginia,65-74,Male,Other,68,6,250150.0
+Virginia,85+,Male,Other,12,2,81850.0
+Virginia,<65,Male,Black,338,37,2253240.0
+Massachusetts,<65,Female,Hispanic,34,4,195910.0
+Alaska,65-74,Male,Other,32,1,93400.0
+South Carolina,65-74,Male,White,1574,136,8575320.0
+South Carolina,<65,Female,Other,8,2,122940.0
+Minnesota,<65,Female,Black,55,3,325860.0
+Maryland,85+,Female,Black,163,21,1036720.0
+Nevada,<65,Male,White,162,18,950380.0
+Iowa,75-84,Female,White,1374,141,8235330.0
+Iowa,75-84,Male,Other,1,0,710.0
+New Jersey,<65,Male,Other,65,7,407620.0
+New Jersey,75-84,Female,Hispanic,98,13,832730.0
+New Jersey,75-84,Female,Black,276,31,1831750.0
+New Jersey,<65,Male,Hispanic,52,6,400350.0
+Arkansas,65-74,Female,White,1431,130,7339540.0
+Texas,65-74,Female,Hispanic,313,26,1574780.0
+North Carolina,65-74,Male,Other,71,6,359560.0
+Alabama,<65,Male,Other,7,1,27680.0
+West Virginia,65-74,Male,Other,2,0,11330.0
+Utah,65-74,Male,White,613,42,2610990.0
+Colorado,75-84,Female,White,1238,133,7444570.0
+Colorado,85+,Female,White,685,70,4403090.0
+Colorado,<65,Female,White,400,38,2188840.0
+District of Columbia,75-84,Male,White,57,5,246700.0
+District of Columbia,65-74,Female,Other,1,0,90.0
+Indiana,<65,Male,White,771,82,4736830.0
+Indiana,85+,Male,Black,51,5,318490.0
+Louisiana,65-74,Male,Hispanic,1,0,3490.0
+Oklahoma,<65,Female,Other,78,11,667980.0
+Washington,75-84,Female,White,1718,183,10733170.0
+Oklahoma,65-74,Male,White,1261,127,7219990.0
+Oklahoma,65-74,Female,Black,73,5,366170.0
+Oregon,85+,Female,White,691,62,3684380.0
+Hawaii,85+,Male,White,48,6,287430.0
+Tennessee,<65,Female,Other,19,1,87020.0
+Other,85+,Male,Black,8,0,13720.0
+Wisconsin,<65,Male,Other,28,3,159780.0
+Massachusetts,<65,Male,White,853,81,5121220.0
+Alaska,75-84,Female,Other,40,3,241120.0
+Alaska,85+,Female,Other,12,0,26210.0
+Massachusetts,85+,Female,Hispanic,6,0,13250.0
+Massachusetts,75-84,Female,Hispanic,10,2,90530.0
+South Carolina,75-84,Male,White,1082,117,6809540.0
+South Carolina,65-74,Male,Other,18,1,71100.0
+Wyoming,75-84,Female,White,211,26,1687430.0
+Wyoming,85+,Female,White,103,11,644070.0
+Maine,65-74,Male,Other,4,0,11050.0
+New Mexico,75-84,Male,White,382,29,2220580.0
+New Mexico,65-74,Male,White,648,55,2904270.0
+New Jersey,65-74,Female,Other,175,10,685040.0
+Texas,85+,Male,White,1629,237,12469790.0
+Texas,<65,Male,White,1790,177,10438930.0
+North Carolina,75-84,Male,Black,244,35,1950270.0
+Arizona,<65,Female,Black,42,4,262130.0
+Florida,65-74,Male,White,6235,529,33511500.0
+Florida,<65,Male,Other,48,5,277160.0
+Rhode Island,85+,Male,Black,6,0,26690.0
+Missouri,75-84,Female,White,1951,187,11612140.0
+Connecticut,<65,Female,White,387,37,2113930.0
+Georgia,75-84,Male,Other,28,3,123790.0
+Georgia,65-74,Male,Hispanic,18,2,91870.0
+Illinois,85+,Female,Other,51,7,457440.0
+Michigan,65-74,Female,Black,438,47,2841050.0
+Colorado,85+,Male,Other,3,0,11990.0
+Ohio,<65,Male,White,1430,187,9758010.0
+Ohio,75-84,Male,Black,192,29,1542390.0
+Nebraska,75-84,Male,Other,4,0,9760.0
+Ohio,85+,Male,Other,10,1,76290.0
+Washington,<65,Male,Hispanic,7,0,10790.0
+Kentucky,65-74,Male,White,1613,158,9231370.0
+Hawaii,75-84,Female,Black,3,0,12940.0
+Tennessee,65-74,Female,White,2622,211,13931820.0
+Wisconsin,85+,Male,White,695,94,4979170.0
+Wisconsin,65-74,Female,Hispanic,1,0,330.0
+Virginia,65-74,Female,Other,101,4,351540.0
+Massachusetts,<65,Male,Other,49,4,218440.0
+Alaska,85+,Male,White,27,3,134150.0
+Massachusetts,85+,Male,Other,6,0,10370.0
+South Carolina,85+,Male,Other,3,0,17290.0
+Minnesota,65-74,Male,Other,23,2,111650.0
+Minnesota,65-74,Female,Hispanic,10,0,29410.0
+Delaware,65-74,Female,Hispanic,3,0,17250.0
+Minnesota,75-84,Male,Other,20,0,93670.0
+Maryland,75-84,Female,Black,372,42,2311790.0
+Nevada,75-84,Female,Other,34,3,221620.0
+New Mexico,75-84,Female,Hispanic,53,6,368420.0
+North Dakota,<65,Male,White,74,8,393400.0
+California,85+,Male,White,2305,258,14659210.0
+California,65-74,Female,Other,1437,94,7081430.0
+California,<65,Male,White,2171,227,13442830.0
+New Jersey,85+,Male,White,973,123,6667260.0
+Texas,<65,Male,Hispanic,334,28,1828280.0
+Arkansas,85+,Male,Black,28,5,171070.0
+Arizona,85+,Female,White,910,104,5441730.0
+Arizona,<65,Male,White,422,43,2514200.0
+North Carolina,85+,Male,Black,97,21,987160.0
+Arizona,85+,Female,Other,46,5,269180.0
+Florida,75-84,Male,Black,271,29,1745420.0
+Rhode Island,<65,Female,White,130,11,685630.0
+New York,75-84,Male,Other,195,14,953240.0
+New York,<65,Female,Hispanic,192,14,1016990.0
+Rhode Island,65-74,Male,Other,16,3,95960.0
+Rhode Island,75-84,Male,Other,1,0,560.0
+Missouri,65-74,Female,Black,189,14,969120.0
+Kansas,<65,Male,White,317,41,1996540.0
+Kansas,75-84,Female,Other,20,4,153820.0
+Illinois,<65,Male,White,1112,115,6340890.0
+Utah,85+,Male,White,162,12,909840.0
+Illinois,<65,Female,Hispanic,62,4,307290.0
+Utah,65-74,Male,Hispanic,6,0,37170.0
+Michigan,85+,Male,White,1104,136,7369140.0
+Colorado,75-84,Male,Black,22,2,101230.0
+District of Columbia,<65,Male,Black,57,6,320230.0
+Colorado,85+,Male,Hispanic,7,1,54690.0
+Nebraska,<65,Male,White,163,11,798450.0
+Nebraska,65-74,Female,Other,10,0,31530.0
+Washington,85+,Female,White,1125,111,6316260.0
+Hawaii,<65,Male,Other,71,7,390710.0
+Kentucky,<65,Female,Other,2,2,44780.0
+Kentucky,65-74,Female,Black,88,2,301020.0
+Other,<65,Male,White,349,20,1593190.0
+Other,75-84,Female,White,487,34,2287050.0
+Other,85+,Male,Hispanic,77,8,489470.0
+Wisconsin,65-74,Female,Other,39,6,283720.0
+Mississippi,<65,Female,Black,344,35,2044430.0
+Wisconsin,75-84,Male,Black,19,2,86930.0
+Wisconsin,85+,Female,Other,11,0,49340.0
+Virginia,75-84,Male,White,1688,165,9528740.0
+Virginia,65-74,Male,Hispanic,17,2,98870.0
+Massachusetts,65-74,Male,White,1825,141,9078540.0
+New Hampshire,<65,Female,White,216,22,1216230.0
+Minnesota,65-74,Female,Black,31,6,273650.0
+New Mexico,75-84,Male,Black,2,0,1810.0
+New Jersey,85+,Female,White,2101,214,13218560.0
+New Jersey,65-74,Male,Other,133,18,748720.0
+California,75-84,Male,Hispanic,302,29,1626540.0
+Arizona,75-84,Male,Other,46,6,259810.0
+North Carolina,85+,Male,Other,3,0,1160.0
+Florida,85+,Male,Other,35,1,137590.0
+New York,75-84,Male,White,3924,439,24443070.0
+Rhode Island,85+,Male,White,156,21,1089860.0
+Rhode Island,<65,Male,White,153,13,815290.0
+New York,75-84,Male,Hispanic,125,8,688870.0
+Rhode Island,<65,Male,Hispanic,4,0,8500.0
+Rhode Island,75-84,Male,Black,3,0,6570.0
+Georgia,75-84,Female,White,2367,242,14235640.0
+Georgia,<65,Male,Other,25,0,74580.0
+Idaho,65-74,Female,Other,9,0,32670.0
+Utah,<65,Female,Hispanic,7,1,33890.0
+Utah,75-84,Male,Hispanic,14,2,49550.0
+Colorado,65-74,Female,Black,49,0,132060.0
+Colorado,75-84,Female,Hispanic,23,2,194440.0
+Ohio,75-84,Female,Black,355,45,2377560.0
+Nebraska,85+,Female,Black,7,1,40640.0
+Louisiana,<65,Female,Black,320,42,2198020.0
+Indiana,65-74,Male,Hispanic,10,1,47280.0
+Oklahoma,85+,Female,White,729,107,5550260.0
+Washington,75-84,Female,Other,131,13,645560.0
+Oklahoma,85+,Male,Other,19,4,227250.0
+Washington,<65,Female,Black,28,5,341400.0
+Kentucky,65-74,Male,Other,13,1,74690.0
+Oregon,<65,Female,Black,3,0,3190.0
+Other,65-74,Male,Other,85,3,251750.0
+Tennessee,75-84,Male,Other,4,0,20260.0
+Mississippi,75-84,Male,White,540,60,3303320.0
+Mississippi,65-74,Male,Other,6,1,24480.0
+Wisconsin,85+,Female,Black,11,1,62330.0
+Virginia,65-74,Female,Hispanic,12,0,25760.0
+Massachusetts,75-84,Male,Black,37,3,202910.0
+New Hampshire,85+,Female,White,378,48,2478930.0
+South Carolina,<65,Male,Black,370,62,3086110.0
+Delaware,85+,Female,Black,17,6,296690.0
+Maine,65-74,Female,White,717,45,3266660.0
+Iowa,<65,Female,Other,2,0,13420.0
+New Mexico,<65,Female,Other,15,0,71500.0
+Texas,85+,Female,Other,57,3,256810.0
+Texas,85+,Male,Black,119,13,810280.0
+Alabama,75-84,Male,Other,12,0,21940.0
+Montana,<65,Female,White,120,14,696230.0
+Arizona,75-84,Female,Hispanic,49,3,203280.0
+Arizona,<65,Male,Hispanic,45,3,186170.0
+Alabama,<65,Male,Black,443,42,2412850.0
+Arizona,85+,Male,Hispanic,6,0,11440.0
+Florida,65-74,Male,Other,155,15,968680.0
+Rhode Island,75-84,Male,White,230,19,1098410.0
+Vermont,65-74,Male,Other,9,0,22060.0
+Connecticut,75-84,Male,White,944,102,5984780.0
+Missouri,75-84,Female,Other,14,0,32940.0
+West Virginia,65-74,Female,Black,12,1,33490.0
+Kansas,85+,Female,Hispanic,2,1,29810.0
+Kansas,<65,Male,Hispanic,3,0,4080.0
+Idaho,<65,Male,Other,14,4,217390.0
+Illinois,<65,Male,Hispanic,43,3,251190.0
+Michigan,<65,Male,Other,46,4,239460.0
+Michigan,85+,Male,Other,13,0,58840.0
+Nebraska,65-74,Female,White,676,56,3402490.0
+Indiana,75-84,Female,White,2414,248,14403220.0
+South Dakota,65-74,Male,White,357,26,1694590.0
+South Dakota,75-84,Male,White,273,21,1451370.0
+Indiana,<65,Female,Black,173,20,1102450.0
+Louisiana,75-84,Male,Black,142,9,609180.0
+Indiana,<65,Female,Other,20,2,125920.0
+South Dakota,<65,Female,Other,14,3,103030.0
+Oklahoma,75-84,Female,White,1282,155,8206910.0
+Washington,<65,Male,Other,52,7,367820.0
+Washington,<65,Female,Hispanic,28,1,96550.0
+Kentucky,<65,Female,White,977,108,5999930.0
+Tennessee,<65,Female,Black,251,31,1669980.0
+Alaska,<65,Male,White,26,4,175830.0
+Alaska,<65,Female,Other,28,4,177120.0
+Alaska,85+,Female,White,32,4,175190.0
+South Carolina,65-74,Female,White,1847,139,9508960.0
+South Carolina,85+,Male,White,352,49,2364690.0
+South Carolina,85+,Female,Black,204,36,1625060.0
+South Carolina,<65,Female,Black,397,42,2562230.0
+New Hampshire,65-74,Male,Other,10,0,39800.0
+Minnesota,75-84,Male,Black,13,1,65650.0
+Maryland,65-74,Female,Hispanic,7,0,13010.0
+Maine,75-84,Male,White,455,36,2227280.0
+Wyoming,85+,Male,White,56,5,401670.0
+Nevada,<65,Female,Hispanic,5,0,35720.0
+Nevada,85+,Female,Other,11,2,57520.0
+Iowa,65-74,Male,White,1104,84,5138320.0
+Iowa,75-84,Male,Black,9,0,31870.0
+New Mexico,85+,Female,White,259,32,1678690.0
+New Mexico,<65,Male,Hispanic,50,9,373820.0
+New Mexico,65-74,Female,Black,12,0,24020.0
+New Mexico,65-74,Female,Hispanic,19,0,59080.0
+North Dakota,65-74,Male,White,251,25,1343320.0
+California,75-84,Male,White,4699,444,26961590.0
+New Jersey,75-84,Male,Other,85,5,404750.0
+Texas,<65,Female,White,1948,248,13684330.0
+Texas,65-74,Male,White,5767,484,30768130.0
+Texas,75-84,Male,White,4182,449,26100120.0
+Texas,65-74,Male,Hispanic,206,29,1460670.0
+Texas,85+,Female,Black,285,32,1837670.0
+Arkansas,85+,Female,Other,2,0,15680.0
+Alabama,75-84,Female,White,1572,163,9371960.0
+New York,85+,Male,White,1806,238,13214520.0
+Vermont,65-74,Male,White,250,11,1022660.0
+Rhode Island,85+,Female,White,223,29,1535570.0
+New York,65-74,Male,Other,287,21,1310750.0
+New York,65-74,Female,Hispanic,200,12,998500.0
+Connecticut,<65,Male,White,359,37,2150530.0
+Connecticut,75-84,Female,Hispanic,14,1,50070.0
+Missouri,75-84,Female,Black,161,24,1374380.0
+Georgia,85+,Male,Other,7,0,25240.0
+Pennsylvania,<65,Male,White,1422,145,8496360.0
+Utah,75-84,Male,White,431,37,2055970.0
+Colorado,75-84,Female,Other,34,3,164740.0
+Colorado,85+,Female,Black,11,1,63440.0
+Michigan,75-84,Male,Hispanic,5,0,1620.0
+Ohio,75-84,Male,White,2625,296,16901540.0
+Nebraska,65-74,Male,White,630,66,3641710.0
+Nebraska,85+,Female,White,478,59,3403760.0
+Nebraska,<65,Male,Other,5,1,53750.0
+Indiana,<65,Male,Other,28,2,175540.0
+Louisiana,85+,Female,Other,2,0,50.0
+Oklahoma,75-84,Male,White,913,98,5519020.0
+Washington,85+,Male,Other,41,5,281490.0
+Tennessee,75-84,Female,White,2011,203,12156470.0
+Mississippi,85+,Female,Other,5,1,26660.0
+Mississippi,<65,Male,Black,334,38,2019260.0
+Mississippi,85+,Female,Black,132,20,957090.0
+Wisconsin,<65,Female,Hispanic,5,0,12790.0
+Wisconsin,75-84,Male,Other,21,5,251390.0
+Virginia,65-74,Female,Black,532,48,3207940.0
+South Carolina,65-74,Male,Hispanic,3,0,1240.0
+Minnesota,<65,Female,White,547,64,3553560.0
+Delaware,75-84,Male,Black,29,3,123960.0
+Nevada,65-74,Male,Black,42,6,271090.0
+Nevada,85+,Female,Black,19,1,67010.0
+Iowa,85+,Female,White,840,85,5140430.0
+New Mexico,65-74,Female,White,826,64,3834600.0
+California,85+,Female,White,4326,450,26045150.0
+Arkansas,85+,Female,White,585,59,3829580.0
+Arkansas,<65,Female,Black,147,12,851950.0
+Texas,75-84,Female,Black,549,62,3916480.0
+Arizona,65-74,Male,White,1686,133,8458250.0
+Alabama,<65,Female,Black,498,56,2826520.0
+North Carolina,65-74,Female,Black,715,67,4055000.0
+North Carolina,<65,Male,Black,567,60,3652230.0
+Florida,<65,Female,White,1837,238,12929740.0
+Vermont,75-84,Male,White,174,13,826360.0
+New York,85+,Female,Black,382,58,3136650.0
+New York,75-84,Male,Black,303,32,1818900.0
+Rhode Island,<65,Female,Black,7,0,26200.0
+Missouri,<65,Male,Black,201,28,1489490.0
+Connecticut,65-74,Male,Black,47,6,226970.0
+Pennsylvania,<65,Male,Black,222,22,1289790.0
+Kansas,75-84,Male,Black,22,1,105170.0
+Illinois,<65,Female,Other,43,5,335420.0
+Utah,<65,Male,Other,2,0,680.0
+Michigan,75-84,Female,White,3400,385,21772150.0
+District of Columbia,75-84,Female,White,39,7,279770.0
+Colorado,65-74,Male,Other,32,2,92300.0
+District of Columbia,75-84,Male,Black,47,2,152580.0
+Louisiana,65-74,Female,White,1473,122,7925990.0
+South Dakota,<65,Female,White,77,11,446000.0
+Indiana,<65,Male,Black,158,21,1175830.0
+Indiana,85+,Female,Other,8,0,12560.0
+Oregon,<65,Male,White,327,29,1649640.0
+Oregon,85+,Male,Other,7,1,32930.0
+Tennessee,75-84,Male,Black,114,16,840230.0
+Wisconsin,65-74,Female,White,1959,149,10390760.0
+Mississippi,75-84,Female,White,824,93,5023720.0
+Wisconsin,75-84,Male,White,1414,144,8866600.0
+Mississippi,85+,Male,Black,58,8,412010.0
+Virginia,<65,Female,Hispanic,4,1,35830.0
+Massachusetts,<65,Male,Black,96,9,545220.0
+Alaska,85+,Male,Other,7,1,74700.0
+South Carolina,<65,Male,White,581,48,3203520.0
+New Hampshire,<65,Male,Other,2,0,580.0
+New Hampshire,65-74,Female,Other,9,2,61670.0
+Minnesota,<65,Male,Other,49,8,453740.0
+Maryland,65-74,Female,Other,96,7,411900.0
+Maryland,75-84,Female,Other,41,4,182870.0
+Maine,<65,Male,White,303,23,1340380.0
+Nevada,<65,Male,Hispanic,13,0,48300.0
+Maine,<65,Male,Other,17,1,55280.0
+Iowa,85+,Male,White,461,43,2768080.0
+North Dakota,65-74,Female,White,302,11,1126150.0
+California,85+,Female,Other,629,64,3663230.0
+New Jersey,<65,Female,Other,33,1,100640.0
+North Carolina,85+,Female,White,1591,205,11055830.0
+Alabama,<65,Female,White,744,99,4918610.0
+Montana,<65,Male,White,117,12,677590.0
+Arizona,85+,Female,Hispanic,23,1,94330.0
+Florida,75-84,Female,Black,471,51,2958570.0
+New York,<65,Male,Black,404,65,3312530.0
+Georgia,<65,Male,White,774,74,4752150.0
+Pennsylvania,<65,Female,White,1416,157,8487090.0
+Kansas,85+,Male,White,375,43,2546700.0
+Kansas,65-74,Female,Other,21,1,65960.0
+Colorado,65-74,Female,Hispanic,26,3,284490.0
+District of Columbia,<65,Female,White,3,1,45420.0
+South Dakota,75-84,Female,White,344,34,2137050.0
+Indiana,<65,Female,White,978,102,6372690.0
+Louisiana,65-74,Male,Other,15,2,100120.0
+Louisiana,65-74,Female,Hispanic,2,0,5150.0
+Oklahoma,<65,Female,White,537,60,3374100.0
+Oklahoma,65-74,Male,Black,51,6,293000.0
+Washington,85+,Female,Other,53,8,389140.0
+Washington,65-74,Male,Hispanic,16,0,37290.0
+Washington,85+,Male,Black,9,2,75450.0
+Oklahoma,75-84,Female,Hispanic,2,0,10820.0
+Hawaii,75-84,Male,Other,196,19,1259890.0
+Oregon,85+,Female,Other,10,0,23950.0
+Oregon,75-84,Female,Other,16,1,92470.0
+Mississippi,75-84,Female,Black,239,25,1650490.0
+New Hampshire,65-74,Female,Black,12,1,55760.0
+Minnesota,<65,Female,Other,32,4,183960.0
+Maryland,<65,Male,White,304,30,1775200.0
+Nevada,75-84,Female,Black,24,4,134310.0
+Maine,75-84,Female,Other,3,1,24720.0
+Nevada,85+,Male,Other,3,0,7540.0
+New Mexico,<65,Female,Black,9,3,135520.0
+New Mexico,75-84,Female,Other,27,5,215590.0
+New Jersey,75-84,Male,Hispanic,39,3,217180.0
+Montana,75-84,Female,White,348,41,2073080.0
+Florida,65-74,Female,Other,170,20,1216130.0
+Florida,85+,Male,Black,95,13,653170.0
+Vermont,65-74,Female,White,337,22,1622890.0
+Rhode Island,<65,Female,Other,3,0,14820.0
+Missouri,75-84,Male,White,1571,175,9553660.0
+Connecticut,75-84,Male,Black,51,7,418640.0
+Connecticut,85+,Male,Black,8,0,22930.0
+Connecticut,75-84,Female,Black,96,10,559440.0
+Kansas,85+,Female,White,718,98,4770870.0
+Pennsylvania,75-84,Male,White,3122,303,18692430.0
+Pennsylvania,85+,Female,Black,174,24,1487290.0
+Pennsylvania,75-84,Female,Other,32,2,102210.0
+Illinois,85+,Male,Black,85,19,734520.0
+Illinois,<65,Male,Other,40,3,209800.0
+Idaho,65-74,Male,Other,3,0,13170.0
+Michigan,75-84,Male,White,2648,289,16133490.0
+District of Columbia,75-84,Female,Hispanic,5,0,27090.0
+Michigan,85+,Female,Hispanic,4,1,35400.0
+Ohio,65-74,Male,Hispanic,6,1,26160.0
+Nebraska,75-84,Female,Other,2,0,5550.0
+Indiana,75-84,Male,White,1541,159,9711110.0
+Indiana,65-74,Male,Black,142,20,807730.0
+Washington,85+,Male,White,648,69,3872380.0
+Washington,<65,Male,White,632,56,3370900.0
+Kentucky,85+,Female,White,781,104,5315360.0
+Hawaii,65-74,Male,Other,242,23,1317580.0
+Wisconsin,75-84,Female,Hispanic,6,0,6940.0
+Mississippi,75-84,Male,Black,143,16,866380.0
+Mississippi,<65,Male,Other,5,0,6570.0
+Virginia,85+,Male,White,635,72,4245280.0
+Virginia,75-84,Female,Black,424,48,2567670.0
+Minnesota,75-84,Female,Black,26,3,183380.0
+Maryland,75-84,Male,White,1213,157,8251970.0
+Wyoming,65-74,Female,Other,6,1,53120.0
+Iowa,75-84,Female,Black,5,0,4550.0
+North Dakota,85+,Male,White,90,10,422380.0
+New Jersey,65-74,Male,White,2427,237,13665110.0
+Texas,75-84,Female,Other,132,14,643430.0
+Arkansas,65-74,Male,Hispanic,2,1,20040.0
+North Carolina,65-74,Male,White,2799,250,15103770.0
+North Carolina,<65,Female,White,1212,130,7410820.0
+North Carolina,65-74,Male,Black,415,38,2262330.0
+Florida,65-74,Female,White,7396,604,39194810.0
+Florida,65-74,Female,Hispanic,324,31,1785080.0
+Florida,65-74,Male,Black,529,49,2930260.0
+Vermont,85+,Female,White,171,21,1071130.0
+Connecticut,<65,Male,Hispanic,11,0,24630.0
+Pennsylvania,65-74,Female,White,4440,375,23530340.0
+West Virginia,85+,Female,White,403,48,2918750.0
+Kansas,65-74,Male,Black,29,3,181560.0
+Kansas,<65,Male,Black,46,2,190280.0
+Kansas,<65,Male,Other,14,0,40070.0
+Idaho,75-84,Female,White,465,44,2691620.0
+Illinois,65-74,Female,Other,156,7,603190.0
+Michigan,<65,Female,Black,439,56,3214890.0
+Michigan,85+,Male,Black,113,12,718680.0
+Michigan,<65,Female,Other,37,4,236450.0
+Michigan,75-84,Male,Other,32,3,158710.0
+Ohio,75-84,Male,Hispanic,5,0,6480.0
+Washington,65-74,Female,Other,172,10,624500.0
+Washington,85+,Female,Hispanic,4,0,16690.0
+Kentucky,<65,Male,White,1098,108,6101750.0
+Hawaii,65-74,Female,White,147,5,520670.0
+Kentucky,<65,Male,Black,72,6,407900.0
+Oregon,75-84,Female,Hispanic,5,3,103450.0
+Tennessee,85+,Female,White,1116,136,7742940.0
+Mississippi,75-84,Male,Other,7,2,62710.0
+Massachusetts,85+,Male,Hispanic,6,0,5290.0
+Alaska,65-74,Male,Black,1,0,1880.0
+New Hampshire,75-84,Male,White,351,44,2237100.0
+South Carolina,65-74,Female,Other,20,0,49030.0
+Minnesota,85+,Male,White,501,64,3651540.0
+Minnesota,65-74,Female,Other,48,4,232960.0
+Maryland,75-84,Female,White,1739,178,10322290.0
+Maryland,85+,Male,Black,66,16,599300.0
+Iowa,85+,Female,Other,3,0,21570.0
+New Mexico,75-84,Female,White,455,51,2928500.0
+New Mexico,75-84,Male,Other,25,1,112640.0
+North Dakota,<65,Female,White,65,6,423930.0
+California,65-74,Female,Hispanic,538,39,2546890.0
+California,65-74,Male,Hispanic,268,30,1497870.0
+California,75-84,Female,Black,358,37,2164430.0
+Texas,75-84,Female,Hispanic,425,48,2597680.0
+Texas,<65,Male,Black,611,88,5076920.0
+North Carolina,85+,Female,Other,19,3,213820.0
+Arizona,85+,Male,Other,2,0,2510.0
+Rhode Island,85+,Female,Black,1,0,70.0
+Missouri,<65,Female,White,875,101,5932500.0
+Missouri,65-74,Male,Black,151,23,1174120.0
+Connecticut,85+,Female,Other,13,0,58430.0
+Connecticut,75-84,Female,Other,15,2,117710.0
+Pennsylvania,65-74,Male,White,3505,315,19254000.0
+Pennsylvania,75-84,Female,Hispanic,15,0,64170.0
+Kansas,65-74,Female,Black,36,2,127400.0
+Pennsylvania,65-74,Female,Hispanic,7,2,54800.0
+Kansas,65-74,Male,Hispanic,4,0,5690.0
+Utah,75-84,Male,Other,11,2,72630.0
+Utah,<65,Female,Other,9,0,33460.0
+Utah,65-74,Male,Other,12,2,99140.0
+Colorado,<65,Male,White,405,33,2075260.0
+Michigan,75-84,Female,Hispanic,9,0,21070.0
+Michigan,85+,Female,Black,230,32,1623530.0
+District of Columbia,65-74,Female,Black,152,10,728320.0
+District of Columbia,65-74,Male,Other,2,0,130.0
+Ohio,65-74,Male,White,3364,316,19352170.0
+Washington,65-74,Female,White,2091,151,10168720.0
+Washington,<65,Female,White,750,67,4136680.0
+Oklahoma,85+,Male,Black,12,2,89100.0
+Washington,65-74,Female,Black,43,3,186210.0
+Oklahoma,65-74,Female,Hispanic,2,0,2110.0
+Kentucky,85+,Male,White,391,40,2546670.0
+Other,85+,Female,White,172,12,887470.0
+Tennessee,<65,Male,Black,207,23,1433940.0
+Wisconsin,<65,Female,Other,20,1,101440.0
+Mississippi,65-74,Female,Black,381,33,2089000.0
+Wisconsin,65-74,Female,Black,65,2,229940.0
+Wisconsin,65-74,Male,Black,50,5,266890.0
+Virginia,65-74,Female,White,2734,218,13966510.0
+Massachusetts,85+,Male,White,759,96,5437160.0
+Massachusetts,85+,Female,Black,29,3,188960.0
+Delaware,<65,Male,Black,27,2,163150.0
+Maryland,85+,Female,Other,32,5,345020.0
+Maryland,<65,Male,Black,220,43,1944830.0
+Nevada,<65,Male,Black,38,8,333440.0
+Nevada,65-74,Male,Hispanic,4,0,5530.0
+New Mexico,85+,Female,Hispanic,25,1,90390.0
